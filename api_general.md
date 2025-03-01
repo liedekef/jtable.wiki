@@ -201,7 +201,7 @@ deleteConfirmation: function(data) {
 ```javascript
             listQueryParams: {
                     'action': "my_action",
-                    'other_param': other_value,
+                    'other_param': "other_value",
             }
 ```
   Or, if you want data evaluated live:
@@ -209,7 +209,6 @@ deleteConfirmation: function(data) {
             listQueryParams: function () {
                 let params = {
                     'action': "my_action",
-                    'trash': $_GET['trash'],
                     'search_person': $('#search_person').val(),
                     'search_groups': $('#search_groups').val(),
                 }
