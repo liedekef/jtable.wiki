@@ -276,10 +276,11 @@ PhoneType: {
 - **Description**: The data type for this field. Possible values:
   - `'password'`: Shows a password input.
   - `'textarea'`: Shows a textarea.
-  - `'date'`: Shows a date picker.
+  - `'date'`: Shows a date picker. If jquery datepicker extension is not installed/loaded, a html5 datepicker is used.
   - `'radiobutton'`: Shows a radio button list.
   - `'checkbox'`: Shows a checkbox.
   - `'hidden'`: Hides the field in the table.
+  - `'range','week','datetime-local',...`: any valid html5 input-type
 
 ---
 
