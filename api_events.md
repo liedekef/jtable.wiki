@@ -2,29 +2,29 @@
 
 ## Events
 
-- [closeRequested](#event-closerequested)
-- [formClosed](#event-formclosed)
-- [formCreated](#event-formcreated)
-- [formSubmitting](#event-formsubmitting)
-- [loadingRecords](#event-loadingrecords)
-- [recordAdded](#event-recordadded)
-- [recordDeleted](#event-recorddeleted)
-- [recordsLoaded](#event-recordsloaded)
-- [recordUpdated](#event-recordupdated)
-- [rowInserted](#event-rowinserted)
-- [rowsRemoved](#event-rowsremoved)
-- [rowUpdated](#event-rowupdated)
-- [selectionChanged](#event-selectionchanged)
+- [closeRequested](#closerequested)
+- [formClosed](#formclosed)
+- [formCreated](#formcreated)
+- [formSubmitting](#formsubmitting)
+- [loadingRecords](#loadingrecords)
+- [recordAdded](#recordadded)
+- [recordDeleted](#recorddeleted)
+- [recordsLoaded](#recordsloaded)
+- [recordUpdated](#recordupdated)
+- [rowInserted](#rowinserted)
+- [rowsRemoved](#rowsremoved)
+- [rowUpdated](#rowupdated)
+- [selectionChanged](#selectionchanged)
 
 ---
 
-## `closeRequested(event, data)` {#event-closerequested}
+## closeRequested
 
-This event is raised when the user clicks the close button/icon of the table. The close button is shown if [`showCloseButton`](#genopt-showclosebutton) is set to `true`.
+This event is raised when the user clicks the close button/icon of the table. The close button is shown if [`showCloseButton`](#showclosebutton) is set to `true`.
 
 ---
 
-## `formClosed(event, data)` {#event-formclosed}
+## formClosed
 
 This event is raised when an edit or create form dialog is closed.
 
@@ -35,7 +35,7 @@ This event is raised when an edit or create form dialog is closed.
 
 ---
 
-## `formCreated(event, data)` {#event-formcreated}
+## formCreated
 
 This event is raised when an edit or create form is created for a record.
 
@@ -47,7 +47,7 @@ This event is raised when an edit or create form is created for a record.
 
 ---
 
-## `formSubmitting(event, data)` {#event-formsubmitting}
+## formSubmitting
 
 This event is raised when the save/submit button is clicked for a create or edit form.
 
@@ -61,13 +61,13 @@ This event is raised when the save/submit button is clicked for a create or edit
 
 ---
 
-## `loadingRecords(event, data)` {#event-loadingrecords}
+## loadingRecords
 
 This event is raised just before an AJAX request to load records from the server.
 
 ---
 
-## `recordAdded(event, data)` {#event-recordadded}
+## recordAdded
 
 This event is raised when a user successfully creates and saves a new record.
 
@@ -77,7 +77,7 @@ This event is raised when a user successfully creates and saves a new record.
 
 ---
 
-## `recordDeleted(event, data)` {#event-recorddeleted}
+## recordDeleted
 
 This event is raised when a user successfully deletes a record.
 
@@ -88,7 +88,7 @@ This event is raised when a user successfully deletes a record.
 
 ---
 
-## `recordsLoaded(event, data)` {#event-recordsloaded}
+## recordsLoaded
 
 This event is raised when jTable loads records from the server and refreshes the table.
 
@@ -98,7 +98,7 @@ This event is raised when jTable loads records from the server and refreshes the
 
 ---
 
-## `recordUpdated(event, data)` {#event-recordupdated}
+## recordUpdated
 
 This event is raised when a user successfully updates a record.
 
@@ -109,7 +109,7 @@ This event is raised when a user successfully updates a record.
 
 ---
 
-## `rowInserted(event, data)` {#event-rowinserted}
+## rowInserted
 
 This event is raised when a row is inserted into the table.
 
@@ -120,7 +120,7 @@ This event is raised when a row is inserted into the table.
 
 ---
 
-## `rowsRemoved(event, data)` {#event-rowsremoved}
+## rowsRemoved
 
 This event is raised when rows are removed from the table.
 
@@ -130,7 +130,7 @@ This event is raised when rows are removed from the table.
 
 ---
 
-## `rowUpdated(event, data)` {#event-rowupdated}
+## rowUpdated
 
 This event is raised when a row is updated.
 
@@ -140,7 +140,7 @@ This event is raised when a row is updated.
 
 ---
 
-## `selectionChanged(event, data)` {#event-selectionchanged}
+## selectionChanged
 
 This event is raised when the selected rows on the table change.
 

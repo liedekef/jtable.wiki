@@ -1,24 +1,24 @@
 # jTable API Reference - Field Options
 
-- [columnResizable](#fopt-columnresizable)
-- [create](#fopt-create)
-- [edit](#fopt-edit)
-- [defaultValue](#fopt-defaultvalue)
-- [dependsOn](#fopt-dependson)
-- [display](#fopt-display)
-- [input](#fopt-input)
-- [inputClass](#fopt-inputclass)
-- [inputTitle](#fopt-inputtitle)
-- [key](#fopt-key)
-- [list](#fopt-list)
-- [listClass](#fopt-listclass)
-- [options](#fopt-options)
-- [optionsSorting](#fopt-optionssorting)
-- [sorting](#fopt-sorting)
-- [title](#fopt-title)
-- [type](#fopt-type)
-- [visibility](#fopt-visibility)
-- [width](#fopt-width)
+- [columnResizable](#columnresizable)
+- [create](#create)
+- [edit](#edit)
+- [defaultValue](#defaultvalue)
+- [dependsOn](#dependson)
+- [display](#display)
+- [input](#input)
+- [inputClass](#inputclass)
+- [inputTitle](#inputtitle)
+- [key](#key)
+- [list](#list)
+- [listClass](#listclass)
+- [options](#options)
+- [optionsSorting](#optionssorting)
+- [sorting](#sorting)
+- [title](#title)
+- [type](#type)
+- [visibility](#visibility)
+- [width](#width)
 
 ---
 
@@ -32,35 +32,35 @@ FieldName: {
 
 ---
 
-## `columnResizable` {#fopt-columnresizable}
+## columnResizable
 - **Type**: Boolean
 - **Default**: `true`
-- **Description**: Indicates whether this column can be resized by the user. The table's [`columnResizable`](#genopt-columnresizable) option must be set to `true` (default) to use this option.
+- **Description**: Indicates whether this column can be resized by the user. The table's [`columnResizable`](#columnresizable) option must be set to `true` (default) to use this option.
 
 ---
 
-## `create` {#fopt-create}
+## create
 - **Type**: Boolean
 - **Default**: `true`
-- **Description**: Indicates whether this field is shown in the "create record" form. Default is `false` for the [`key`](#fopt-key) field and `true` for other fields.
+- **Description**: Indicates whether this field is shown in the "create record" form. Default is `false` for the [`key`](#key) field and `true` for other fields.
 
 ---
 
-## `edit` {#fopt-edit}
+## edit
 - **Type**: Boolean
 - **Default**: `true`
-- **Description**: Indicates whether this field is shown in the "edit record" form. Default is `false` for the [`key`](#fopt-key) field and `true` for other fields.
+- **Description**: Indicates whether this field is shown in the "edit record" form. Default is `false` for the [`key`](#key) field and `true` for other fields.
 
 ---
 
-## `defaultValue` {#fopt-defaultvalue}
+## defaultValue
 - **Type**: String
 - **Default**: None
 - **Description**: Sets a default value for the field. It must be a valid value (e.g., for an option list, it must be one of the options).
 
 ---
 
-## `dependsOn` {#fopt-dependson}
+## dependsOn
 - **Type**: String or Array
 - **Default**: None
 - **Description**: Used to create **cascaded dropdowns**. If a combobox field depends on another combobox, jTable can automatically create cascaded dropdowns.
@@ -90,7 +90,7 @@ A field can depend on multiple fields. Use a comma-separated string or an array:
 
 ---
 
-## `display` {#fopt-display}
+## display
 - **Type**: Function
 - **Default**: None
 - **Description**: Allows you to define a fully custom column for the table. The return value of this function is shown in the table.
@@ -110,7 +110,7 @@ TestColumn: {
 
 ---
 
-## `input` {#fopt-input}
+## input
 - **Type**: Function
 - **Default**: None
 - **Description**: Allows you to define a fully custom input element for create/edit forms.
@@ -135,45 +135,45 @@ Name: {
 
 ---
 
-## `inputClass` {#fopt-inputclass}
+## inputClass
 - **Type**: String
 - **Default**: None
 - **Description**: Adds a CSS class to the input element for this field in create/edit forms.
 
 ---
 
-## `inputTitle` {#fopt-inputtitle}
+## inputTitle
 - **Type**: String
 - **Default**: None
-- **Description**: Sets a different title for the field in create/edit forms. If not set, the [`title`](#fopt-title) option is used.
+- **Description**: Sets a different title for the field in create/edit forms. If not set, the [`title`](#title) option is used.
 
 ---
 
-## `key` {#fopt-key}
+## key
 - **Type**: Boolean
 - **Default**: `false`
 - **Description**: Indicates whether this field is the **primary key** of the record. Every record must have one key field.
 
-- If `key` is `true`, [`create`](#fopt-create) and [`edit`](#fopt-edit) default to `false`.
+- If `key` is `true`, [`create`](#create) and [`edit`](#edit) default to `false`.
 - If the key field is not editable, a hidden input is generated for it.
 
 ---
 
-## `list` {#fopt-list}
+## list
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether this field is shown in the table.
 
 ---
 
-## `listClass` {#fopt-listclass}
+## listClass
 - **Type**: String
 - **Default**: None
 - **Description**: Adds a CSS class to the table cell (`<td>`) for this field.
 
 ---
 
-## `options` {#fopt-options}
+## options
 - **Type**: Object, Array, URL, or Function
 - **Default**: None
 - **Description**: Defines the source for an option list (e.g., combobox, radio buttons).
@@ -233,11 +233,11 @@ PhoneType: {
 
 - `data.source`: Can be `'list'`, `'create'`, or `'edit'`.
 - `data.record`: The related record.
-- `data.dependedValues`: Values of depended fields (if [`dependsOn`](#fopt-dependson) is used).
+- `data.dependedValues`: Values of depended fields (if [`dependsOn`](#dependson) is used).
 
 ---
 
-## `optionsSorting` {#fopt-optionssorting}
+## optionsSorting
 - **Type**: String
 - **Default**: None
 - **Description**: Sorts options. Possible values:
@@ -248,21 +248,21 @@ PhoneType: {
 
 ---
 
-## `sorting` {#fopt-sorting}
+## sorting
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether this column can be used to sort the table.
 
 ---
 
-## `title` {#fopt-title}
+## title
 - **Type**: String
 - **Default**: None
 - **Description**: The column header in the table and label in the forms for this field.
 
 ---
 
-## `type` {#fopt-type}
+## type
 - **Type**: String
 - **Default**: `'text'`
 - **Description**: The data type for this field. Possible values:
@@ -275,7 +275,7 @@ PhoneType: {
 
 ---
 
-## `visibility` {#fopt-visibility}
+## visibility
 - **Type**: String
 - **Default**: `'visible'`
 - **Description**: Controls the visibility of the column. Possible values:
@@ -285,7 +285,7 @@ PhoneType: {
 
 ---
 
-## `width` {#fopt-width}
+## width
 - **Type**: Percentage
 - **Default**: `'10%'`
 - **Description**: The width of the column in the table (e.g., `'30%'`). Ensure all column widths add up to 100%.

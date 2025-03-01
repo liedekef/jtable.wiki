@@ -1,27 +1,27 @@
 # jTable API Reference - Methods
 
-- [addRecord](#met-addrecord)
-- [closeChildRow](#met-closechildrow)
-- [closeChildTable](#met-closechildtable)
-- [changeColumnVisibility](#met-changecolumnvisibility)
-- [deleteRecord](#met-deleterecord)
-- [deleteRows](#met-deleterows)
-- [destroy](#met-destroy)
-- [getChildRow](#met-getchildrow)
-- [getRowByKey](#met-getrowbykey)
-- [isChildRowOpen](#met-ischildrowopen)
-- [load](#met-load)
-- [openChildRow](#met-openchildrow)
-- [openChildTable](#met-openchildtable)
-- [reload](#met-reload)
-- [selectedRows](#met-selectedrows)
-- [selectRows](#met-selectrows)
-- [showCreateForm](#met-showcreateform)
-- [updateRecord](#met-updaterecord)
+- [addRecord](#addrecord)
+- [closeChildRow](#closechildrow)
+- [closeChildTable](#closechildtable)
+- [changeColumnVisibility](#changecolumnvisibility)
+- [deleteRecord](#deleterecord)
+- [deleteRows](#deleterows)
+- [destroy](#destroy)
+- [getChildRow](#getchildrow)
+- [getRowByKey](#getrowbykey)
+- [isChildRowOpen](#ischildrowopen)
+- [load](#load)
+- [openChildRow](#openchildrow)
+- [openChildTable](#openchildtable)
+- [reload](#reload)
+- [selectedRows](#selectedrows)
+- [selectRows](#selectrows)
+- [showCreateForm](#showcreateform)
+- [updateRecord](#updaterecord)
 
 ---
 
-## `addRecord(options)` {#met-addrecord}
+## addRecord
 
 This method is used to add a new record to the table programmatically.
 
@@ -53,13 +53,13 @@ $('#StudentTableContainer').jtable('addRecord', {
 
 ---
 
-## `closeChildRow(row)` {#met-closechildrow}
+## closeChildRow
 
 Closes an open child row for a table row. Used internally by jTable to close child tables.
 
 ---
 
-## `closeChildTable(row, closed)` {#met-closechildtable}
+## closeChildTable
 
 Closes an open child table for a table row.
 
@@ -69,7 +69,7 @@ Closes an open child table for a table row.
 
 ---
 
-## `changeColumnVisibility(columnName, visibility)` {#met-changecolumnvisibility}
+## changeColumnVisibility
 
 Changes the visibility of a column.
 
@@ -79,7 +79,7 @@ Changes the visibility of a column.
 
 ---
 
-## `deleteRecord(options)` {#met-deleterecord}
+## deleteRecord
 
 Deletes an existing record from the table programmatically.
 
@@ -100,7 +100,7 @@ $('#StudentTableContainer').jtable('deleteRecord', {
 
 ---
 
-## `deleteRows(rows)` {#met-deleterows}
+## deleteRows
 
 Deletes the specified rows from the server and table.
 
@@ -109,31 +109,31 @@ Deletes the specified rows from the server and table.
 
 ---
 
-## `destroy()` {#met-destroy}
+## destroy
 
 Completely removes the table from its container.
 
 ---
 
-## `getChildRow(row)` {#met-getchildrow}
+## getChildRow
 
 Returns the child row for a table row. Used to add custom content to the child row.
 
 ---
 
-## `getRowByKey(key)` {#met-getrowbykey}
+## getRowByKey
 
 Returns the jQuery row object for a record by its key.
 
 ---
 
-## `isChildRowOpen(row)` {#met-ischildrowopen}
+## isChildRowOpen
 
 Returns `true` if the child row is open for the specified row.
 
 ---
 
-## `load(postData, completeCallback)` {#met-load}
+## load
 
 Loads records from the server.
 
@@ -148,13 +148,13 @@ $('#PersonTable').jtable('load', { CityId: 2, Name: 'Halil' });
 
 ---
 
-## `openChildRow(row)` {#met-openchildrow}
+## openChildRow
 
 Opens a child row for a table row. Used to show custom content.
 
 ---
 
-## `openChildTable(row, tableOptions, opened)` {#met-openchildtable}
+## openChildTable
 
 Opens a child table for a table row.
 
@@ -224,7 +224,7 @@ Phones: {
 
 ---
 
-## `reload(completeCallback)` {#met-reload}
+## reload
 
 Reloads records from the server using the last `postData`.
 
@@ -233,7 +233,7 @@ Reloads records from the server using the last `postData`.
 
 ---
 
-## `selectedRows()` {#met-selectedrows}
+## selectedRows
 
 Returns all selected rows as a jQuery selection.
 
@@ -249,7 +249,7 @@ $selectedRows.each(function () {
 
 ---
 
-## `selectRows(rows)` {#met-selectrows}
+## selectRows
 
 Selects the specified rows.
 
@@ -258,13 +258,13 @@ Selects the specified rows.
 
 ---
 
-## `showCreateForm()` {#met-showcreateform}
+## showCreateForm
 
 Programmatically opens a "create new record" form dialog.
 
 ---
 
-## `updateRecord(options)` {#met-updaterecord}
+## updateRecord
 
 Updates an existing record on the table programmatically.
 

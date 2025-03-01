@@ -1,37 +1,37 @@
 # jTable API Reference - General Options
 
-- [addRecordButton](#genopt-addrecordbutton)
-- [ajaxSettings](#genopt-ajaxsettings)
-- [animationsEnabled](#genopt-animationsenabled)
-- [columnResizable](#genopt-columnresizable)
-- [columnSelectable](#genopt-columnselectable)
-- [defaultDateFormat](#genopt-defaultdateformat)
-- [defaultSorting](#genopt-defaultsorting)
-- [deleteConfirmation](#genopt-deleteconfirmation)
-- [dialogShowEffect](#genopt-dialogshoweffect)
-- [dialogHideEffect](#genopt-dialoghideeffect)
-- [gotoPageArea](#genopt-gotopagearea)
-- [jqueryuiTheme](#genopt-jqueryuitheme)
-- [loadingAnimationDelay](#genopt-loadinganimationdelay)
-- [messages](#genopt-messages)
-- [multiselect](#genopt-multiselect)
-- [multiSorting](#genopt-multisorting)
-- [openChildAsAccordion](#genopt-openchildasaccordion)
-- [paging](#genopt-paging)
-- [pageList](#genopt-pagelist)
-- [pageSize](#genopt-pagesize)
-- [pageSizes](#genopt-pagesizes)
-- [pageSizeChangeArea](#genopt-pagesizechangearea)
-- [saveUserPreferences](#genopt-saveuserpreferences)
-- [selecting](#genopt-selecting)
-- [selectingCheckboxes](#genopt-selectingcheckboxes)
-- [selectOnRowClick](#genopt-selectonrowclick)
-- [showCloseButton](#genopt-showclosebutton)
-- [sorting](#genopt-sorting)
-- [tableId](#genopt-tableid)
-- [title](#genopt-title)
-- [toolbar](#genopt-toolbar)
-- [unAuthorizedRequestRedirectUrl](#genopt-unauthorizedrequestredirecturl)
+- [addRecordButton](#addrecordbutton)
+- [ajaxSettings](#ajaxsettings)
+- [animationsEnabled](#animationsenabled)
+- [columnResizable](#columnresizable)
+- [columnSelectable](#columnselectable)
+- [defaultDateFormat](#defaultdateformat)
+- [defaultSorting](#defaultsorting)
+- [deleteConfirmation](#deleteconfirmation)
+- [dialogShowEffect](#dialogshoweffect)
+- [dialogHideEffect](#dialoghideeffect)
+- [gotoPageArea](#gotopagearea)
+- [jqueryuiTheme](#jqueryuitheme)
+- [loadingAnimationDelay](#loadinganimationdelay)
+- [messages](#messages)
+- [multiselect](#multiselect)
+- [multiSorting](#multisorting)
+- [openChildAsAccordion](#openchildasaccordion)
+- [paging](#paging)
+- [pageList](#pagelist)
+- [pageSize](#pagesize)
+- [pageSizes](#pagesizes)
+- [pageSizeChangeArea](#pagesizechangearea)
+- [saveUserPreferences](#saveuserpreferences)
+- [selecting](#selecting)
+- [selectingCheckboxes](#selectingcheckboxes)
+- [selectOnRowClick](#selectonrowclick)
+- [showCloseButton](#showclosebutton)
+- [sorting](#sorting)
+- [tableId](#tableid)
+- [title](#title)
+- [toolbar](#toolbar)
+- [unAuthorizedRequestRedirectUrl](#unauthorizedrequestredirecturl)
 
 ---
 
@@ -83,14 +83,14 @@ To set multiple options:
 
 ## List of General Options
 
-### `addRecordButton` {#genopt-addrecordbutton}
+### addRecordButton
 - **Type**: jQuery object
 - **Default**: Auto-generated link
 - **Description**: A jQuery object that can be used instead of the '+ add new record' link.
 
 ---
 
-### `ajaxSettings` {#genopt-ajaxsettings}
+### ajaxSettings
 - **Type**: Object
 - **Default**:
   ```javascript
@@ -103,42 +103,42 @@ To set multiple options:
 
 ---
 
-### `animationsEnabled` {#genopt-animationsenabled}
+### animationsEnabled
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether jTable shows animations when creating, updating, or deleting a row.
 
 ---
 
-### `columnResizable` {#genopt-columnresizable}
+### columnResizable
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether jTable allows users to resize data columns by dragging.
 
 ---
 
-### `columnSelectable` {#genopt-columnselectable}
+### columnSelectable
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether jTable allows users to show/hide data columns by right-clicking the table header.
 
 ---
 
-### `defaultDateFormat` {#genopt-defaultdateformat}
+### defaultDateFormat
 - **Type**: String
 - **Default**: `'yy-mm-dd'`
 - **Description**: Default format of a date field. See [jQueryUI datepicker formats](http://docs.jquery.com/UI/Datepicker/formatDate).
 
 ---
 
-### `defaultSorting` {#genopt-defaultsorting}
+### defaultSorting
 - **Type**: String
 - **Default**: None
 - **Description**: Default sorting of the table. Example: `'Name ASC'` or `'Name DESC'`.
 
 ---
 
-### `deleteConfirmation` {#genopt-deleteconfirmation}
+### deleteConfirmation
 - **Type**: Boolean or Function
 - **Default**: `true`
 - **Description**: Controls the delete confirmation process. If a function, it can customize the confirmation message and behavior.
@@ -152,21 +152,21 @@ deleteConfirmation: function(data) {
 
 ---
 
-### `dialogShowEffect` {#genopt-dialogshoweffect}
+### dialogShowEffect
 - **Type**: String
 - **Default**: `'fade'`
 - **Description**: jQueryUI effect used when opening a dialog. Options include `'blind'`, `'bounce'`, `'clip'`, etc.
 
 ---
 
-### `dialogHideEffect` {#genopt-dialoghideeffect}
+### dialogHideEffect
 - **Type**: String
 - **Default**: `'fade'`
 - **Description**: jQueryUI effect used when closing a dialog.
 
 ---
 
-### `gotoPageArea` {#genopt-gotopagearea}
+### gotoPageArea
 - **Type**: String
 - **Default**: `'combobox'`
 - **Description**: Determines how to show the 'go to page' input. Options:
@@ -176,55 +176,55 @@ deleteConfirmation: function(data) {
 
 ---
 
-### `jqueryuiTheme` {#genopt-jqueryuitheme}
+### jqueryuiTheme
 - **Type**: Boolean
 - **Default**: `false`
 - **Description**: If `true`, jTable uses jQueryUI's color schema and styles.
 
 ---
 
-### `loadingAnimationDelay` {#genopt-loadinganimationdelay}
+### loadingAnimationDelay
 - **Type**: Integer
 - **Default**: `500`
 - **Description**: Delay (in milliseconds) before showing the 'loading...' animation.
 
 ---
 
-### `messages` {#genopt-messages}
+### messages
 - **Type**: Object
 - **Description**: Used to localize jTable. See [localization](#).
 
 ---
 
-### `multiselect` {#genopt-multiselect}
+### multiselect
 - **Type**: Boolean
 - **Default**: `false`
 - **Description**: Indicates whether jTable allows users to select multiple rows at once.
 
 ---
 
-### `multiSorting` {#genopt-multisorting}
+### multiSorting
 - **Type**: Boolean
 - **Default**: `false`
 - **Description**: Indicates whether jTable allows users to sort by multiple columns.
 
 ---
 
-### `openChildAsAccordion` {#genopt-openchildasaccordion}
+### openChildAsAccordion
 - **Type**: Boolean
 - **Default**: `false`
 - **Description**: If `true`, jTable automatically closes other open child tables when a new one is opened.
 
 ---
 
-### `paging` {#genopt-paging}
+### paging
 - **Type**: Boolean
 - **Default**: `false`
 - **Description**: Indicates whether jTable uses paging.
 
 ---
 
-### `pageList` {#genopt-pagelist}
+### pageList
 - **Type**: String
 - **Default**: `'normal'`
 - **Description**: Determines the type of page list. Options:
@@ -233,84 +233,84 @@ deleteConfirmation: function(data) {
 
 ---
 
-### `pageSize` {#genopt-pagesize}
+### pageSize
 - **Type**: Number
 - **Default**: `10`
 - **Description**: Number of rows per page.
 
 ---
 
-### `pageSizes` {#genopt-pagesizes}
+### pageSizes
 - **Type**: Array of Numbers
 - **Default**: `[10, 25, 50, 100, 250, 500]`
 - **Description**: Determines the options in the 'page size change combobox'.
 
 ---
 
-### `pageSizeChangeArea` {#genopt-pagesizechangearea}
+### pageSizeChangeArea
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Determines whether the 'page size change combobox' is visible.
 
 ---
 
-### `saveUserPreferences` {#genopt-saveuserpreferences}
+### saveUserPreferences
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether jTable saves/loads user preferences (e.g., resized columns).
 
 ---
 
-### `selecting` {#genopt-selecting}
+### selecting
 - **Type**: Boolean
 - **Default**: `false`
 - **Description**: Indicates whether jTable allows users to select rows.
 
 ---
 
-### `selectingCheckboxes` {#genopt-selectingcheckboxes}
+### selectingCheckboxes
 - **Type**: Boolean
 - **Default**: `false`
 - **Description**: Indicates whether jTable shows a checkbox column for selecting rows.
 
 ---
 
-### `selectOnRowClick` {#genopt-selectonrowclick}
+### selectOnRowClick
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether users can select a row by clicking anywhere on it.
 
 ---
 
-### `showCloseButton` {#genopt-showclosebutton}
+### showCloseButton
 - **Type**: Boolean
 - **Default**: `false`
 - **Description**: Indicates whether jTable shows a close button for the table.
 
 ---
 
-### `sorting` {#genopt-sorting}
+### sorting
 - **Type**: Boolean
 - **Default**: `false`
 - **Description**: Indicates whether jTable allows sorting.
 
 ---
 
-### `tableId` {#genopt-tableid}
+### tableId
 - **Type**: String
 - **Default**: None
 - **Description**: A unique identifier for the table, used for saving/restoring user preferences.
 
 ---
 
-### `title` {#genopt-title}
+### title
 - **Type**: String
 - **Default**: None
 - **Description**: A string shown at the top of the table.
 
 ---
 
-### `toolbar` {#genopt-toolbar}
+### toolbar
 - **Type**: Object
 - **Default**:
   ```javascript
@@ -338,7 +338,7 @@ toolbar: {
 
 ---
 
-### `unAuthorizedRequestRedirectUrl` {#genopt-unauthorizedrequestredirecturl}
+### unAuthorizedRequestRedirectUrl
 - **Type**: String
 - **Default**: None
 - **Description**: URL to redirect when an AJAX request returns `UnAuthorizedRequest = true` or HTTP status 401.
