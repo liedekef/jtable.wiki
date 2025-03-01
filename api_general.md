@@ -10,6 +10,7 @@
 - [deleteConfirmation](#deleteconfirmation)
 - [dialogShowEffect](#dialogshoweffect)
 - [dialogHideEffect](#dialoghideeffect)
+- [formDialogWidth](#formdialogwidth)
 - [gotoPageArea](#gotopagearea)
 - [jqueryuiTheme](#jqueryuitheme)
 - [loadingAnimationDelay](#loadinganimationdelay)
@@ -22,12 +23,14 @@
 - [pageSize](#pagesize)
 - [pageSizes](#pagesizes)
 - [pageSizeChangeArea](#pagesizechangearea)
+- [roomForSortableIcon](#roomforsortableicon)
 - [saveUserPreferences](#saveuserpreferences)
 - [selecting](#selecting)
 - [selectingCheckboxes](#selectingcheckboxes)
 - [selectOnRowClick](#selectonrowclick)
 - [showCloseButton](#showclosebutton)
 - [sorting](#sorting)
+- [sortingInfoSelector](#sortinginfoselector)
 - [tableId](#tableid)
 - [title](#title)
 - [toolbar](#toolbar)
@@ -166,6 +169,13 @@ deleteConfirmation: function(data) {
 
 ---
 
+### formDialogWidth
+- **Type**: css-width
+- **Default**: ''
+- **Description**: a css-width that changesthe auto-width of the create/edit dialog to something else
+
+---
+
 ### gotoPageArea
 - **Type**: String
 - **Default**: `'combobox'`
@@ -182,6 +192,30 @@ deleteConfirmation: function(data) {
 - **Description**: If `true`, jTable uses jQueryUI's color schema and styles.
 
 ---
+### listQueryParams
+- **Type**: object
+- **Default**: empty
+- **Description**: a list of parameters to be used on every load-call, can be a function
+- **Examples**: 
+```javascript
+            listQueryParams: {
+                    'action': "my_action",
+                    'other_param': other_value,
+            }
+```
+  Or, if you want data evaluated live:
+```javascript
+            listQueryParams: function () {
+                let params = {
+                    'action': "my_action",
+                    'trash': $_GET['trash'],
+                    'search_person': $('#search_person').val(),
+                    'search_groups': $('#search_groups').val(),
+                }
+                return params;
+```
+
+---
 
 ### loadingAnimationDelay
 - **Type**: Integer
@@ -192,7 +226,7 @@ deleteConfirmation: function(data) {
 
 ### messages
 - **Type**: Object
-- **Description**: Used to localize jTable. See [localization](#).
+- **Description**: Used to localize jTable. See [localization](api_localization).
 
 ---
 
@@ -254,6 +288,13 @@ deleteConfirmation: function(data) {
 
 ---
 
+### roomForSortableIcon
+- **Type**: Boolean
+- **Default**: `true`
+- **Description**: adds some room next to the column title, so the sortable icon has room to appear next to the text
+
+---
+
 ### saveUserPreferences
 - **Type**: Boolean
 - **Default**: `true`
@@ -293,6 +334,13 @@ deleteConfirmation: function(data) {
 - **Type**: Boolean
 - **Default**: `false`
 - **Description**: Indicates whether jTable allows sorting.
+
+---
+
+### sortingInfoSelector
+- **Type**: String
+- **Default**: `''`
+- **Description**: if not empty, it should be a jquery selector where the current applied table sorting will be displayed
 
 ---
 

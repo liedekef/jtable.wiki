@@ -16,6 +16,7 @@
 - [optionsSorting](#optionssorting)
 - [sorting](#sorting)
 - [title](#title)
+- [tooltip](#tooltip)
 - [type](#type)
 - [visibility](#visibility)
 - [width](#width)
@@ -259,6 +260,13 @@ PhoneType: {
 - **Type**: String
 - **Default**: None
 - **Description**: The column header in the table and label in the forms for this field.
+
+---
+
+## tooltip
+- **Type**: String
+- **Default**: None
+- **Description**: The column html title which is shown as a tooltip when hovering over it.
 
 ---
 

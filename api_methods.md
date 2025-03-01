@@ -6,9 +6,11 @@
 - [changeColumnVisibility](#changecolumnvisibility)
 - [deleteRecord](#deleterecord)
 - [deleteRows](#deleterows)
+- [deselectRows](#deselectrows)
 - [destroy](#destroy)
 - [getChildRow](#getchildrow)
 - [getRowByKey](#getrowbykey)
+- [invertRowSelection](#invertrowselection)
 - [isChildRowOpen](#ischildrowopen)
 - [load](#load)
 - [openChildRow](#openchildrow)
@@ -109,6 +111,15 @@ Deletes the specified rows from the server and table.
 
 ---
 
+## deselectRows
+
+Deselects the specified rows from the table.
+
+### Parameters:
+- **rows**: A jQuery selection of rows to deselect.
+
+---
+
 ## destroy
 
 Completely removes the table from its container.
@@ -124,6 +135,15 @@ Returns the child row for a table row. Used to add custom content to the child r
 ## getRowByKey
 
 Returns the jQuery row object for a record by its key.
+
+---
+
+## invertRowSelection
+
+Inverts the selection state of the specified row in the table.
+
+### Parameters:
+- **row**: A jQuery row to invert.
 
 ---
 
@@ -145,6 +165,8 @@ Loads records from the server.
 ```javascript
 $('#PersonTable').jtable('load', { CityId: 2, Name: 'Halil' });
 ```
+
+If parameters are given via the load-call and the same parameters exist in the listQueryParams option, the ones in the load-call add/override params defined in the listQueryParams option.
 
 ---
 

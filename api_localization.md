@@ -42,7 +42,11 @@ messages: {
     pageSizeChangeLabel: 'Row count',
     gotoPageLabel: 'Go to page',
     canNotDeletedRecords: 'Cannot delete {0} of {1} records!',
-    deleteProggress: 'Deleted {0} of {1} records, processing...'
+    deleteProggress: 'Deleted {0} of {1} records, processing...',
+    sortingInfoPrefix: 'Applied table sorting: ',
+    ascending: 'Ascending',
+    descending: 'Descending',
+    sortingInfoNone: 'No table sorting applied',
 }
 ```
 
