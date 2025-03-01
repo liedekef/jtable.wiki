@@ -28,7 +28,7 @@ An action value can be a **URL string** or a **function**. See each action for d
 
 ---
 
-## `listAction`
+## `listAction` {#act-listaction}
 
 - **Type**: URL string or function
 - **Default**: None
@@ -99,7 +99,7 @@ listAction: function (postData, jtParams) {
 
 ---
 
-## `createAction`
+## `createAction` {#act-createaction}
 
 - **Type**: URL string or function
 - **Default**: None
@@ -147,7 +147,7 @@ createAction: function (postData) {
 
 ---
 
-## `updateAction`
+## `updateAction` {#act-updateaction}
 
 - **Type**: URL string or function
 - **Default**: None
@@ -195,7 +195,7 @@ updateAction: function (postData) {
 
 ---
 
-## `deleteAction`
+## `deleteAction` {#act-deleteaction}
 
 - **Type**: URL string or function
 - **Default**: None

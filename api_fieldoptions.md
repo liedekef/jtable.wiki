@@ -32,35 +32,35 @@ FieldName: {
 
 ---
 
-## `columnResizable`
+## `columnResizable` {#fopt-columnresizable}
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether this column can be resized by the user. The table's [`columnResizable`](#genopt-columnresizable) option must be set to `true` (default) to use this option.
 
 ---
 
-## `create`
+## `create` {#fopt-create}
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether this field is shown in the "create record" form. Default is `false` for the [`key`](#fopt-key) field and `true` for other fields.
 
 ---
 
-## `edit`
+## `edit` {#fopt-edit}
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether this field is shown in the "edit record" form. Default is `false` for the [`key`](#fopt-key) field and `true` for other fields.
 
 ---
 
-## `defaultValue`
+## `defaultValue` {#fopt-defaultvalue}
 - **Type**: String
 - **Default**: None
 - **Description**: Sets a default value for the field. It must be a valid value (e.g., for an option list, it must be one of the options).
 
 ---
 
-## `dependsOn`
+## `dependsOn` {#fopt-dependson}
 - **Type**: String or Array
 - **Default**: None
 - **Description**: Used to create **cascaded dropdowns**. If a combobox field depends on another combobox, jTable can automatically create cascaded dropdowns.
@@ -90,7 +90,7 @@ A field can depend on multiple fields. Use a comma-separated string or an array:
 
 ---
 
-## `display`
+## `display` {#fopt-display}
 - **Type**: Function
 - **Default**: None
 - **Description**: Allows you to define a fully custom column for the table. The return value of this function is shown in the table.
@@ -110,7 +110,7 @@ TestColumn: {
 
 ---
 
-## `input`
+## `input` {#fopt-input}
 - **Type**: Function
 - **Default**: None
 - **Description**: Allows you to define a fully custom input element for create/edit forms.
@@ -135,21 +135,21 @@ Name: {
 
 ---
 
-## `inputClass`
+## `inputClass` {#fopt-inputclass}
 - **Type**: String
 - **Default**: None
 - **Description**: Adds a CSS class to the input element for this field in create/edit forms.
 
 ---
 
-## `inputTitle`
+## `inputTitle` {#fopt-inputtitle}
 - **Type**: String
 - **Default**: None
 - **Description**: Sets a different title for the field in create/edit forms. If not set, the [`title`](#fopt-title) option is used.
 
 ---
 
-## `key`
+## `key` {#fopt-key}
 - **Type**: Boolean
 - **Default**: `false`
 - **Description**: Indicates whether this field is the **primary key** of the record. Every record must have one key field.
@@ -159,21 +159,21 @@ Name: {
 
 ---
 
-## `list`
+## `list` {#fopt-list}
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether this field is shown in the table.
 
 ---
 
-## `listClass`
+## `listClass` {#fopt-listclass}
 - **Type**: String
 - **Default**: None
 - **Description**: Adds a CSS class to the table cell (`<td>`) for this field.
 
 ---
 
-## `options`
+## `options` {#fopt-options}
 - **Type**: Object, Array, URL, or Function
 - **Default**: None
 - **Description**: Defines the source for an option list (e.g., combobox, radio buttons).
@@ -237,7 +237,7 @@ PhoneType: {
 
 ---
 
-## `optionsSorting`
+## `optionsSorting` {#fopt-optionssorting}
 - **Type**: String
 - **Default**: None
 - **Description**: Sorts options. Possible values:
@@ -248,21 +248,21 @@ PhoneType: {
 
 ---
 
-## `sorting`
+## `sorting` {#fopt-sorting}
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether this column can be used to sort the table.
 
 ---
 
-## `title`
+## `title` {#fopt-title}
 - **Type**: String
 - **Default**: None
 - **Description**: The column header in the table and label in the forms for this field.
 
 ---
 
-## `type`
+## `type` {#fopt-type}
 - **Type**: String
 - **Default**: `'text'`
 - **Description**: The data type for this field. Possible values:
@@ -275,7 +275,7 @@ PhoneType: {
 
 ---
 
-## `visibility`
+## `visibility` {#fopt-visibility}
 - **Type**: String
 - **Default**: `'visible'`
 - **Description**: Controls the visibility of the column. Possible values:
@@ -285,7 +285,7 @@ PhoneType: {
 
 ---
 
-## `width`
+## `width` {#fopt-width}
 - **Type**: Percentage
 - **Default**: `'10%'`
 - **Description**: The width of the column in the table (e.g., `'30%'`). Ensure all column widths add up to 100%.

@@ -21,7 +21,7 @@
 
 ---
 
-## `addRecord(options)`
+## `addRecord(options)` {#met-addrecord}
 
 This method is used to add a new record to the table programmatically.
 
@@ -53,13 +53,13 @@ $('#StudentTableContainer').jtable('addRecord', {
 
 ---
 
-## `closeChildRow(row)`
+## `closeChildRow(row)` {#met-closechildrow}
 
 Closes an open child row for a table row. Used internally by jTable to close child tables.
 
 ---
 
-## `closeChildTable(row, closed)`
+## `closeChildTable(row, closed)` {#met-closechildtable}
 
 Closes an open child table for a table row.
 
@@ -69,7 +69,7 @@ Closes an open child table for a table row.
 
 ---
 
-## `changeColumnVisibility(columnName, visibility)`
+## `changeColumnVisibility(columnName, visibility)` {#met-changecolumnvisibility}
 
 Changes the visibility of a column.
 
@@ -79,7 +79,7 @@ Changes the visibility of a column.
 
 ---
 
-## `deleteRecord(options)`
+## `deleteRecord(options)` {#met-deleterecord}
 
 Deletes an existing record from the table programmatically.
 
@@ -100,7 +100,7 @@ $('#StudentTableContainer').jtable('deleteRecord', {
 
 ---
 
-## `deleteRows(rows)`
+## `deleteRows(rows)` {#met-deleterows}
 
 Deletes the specified rows from the server and table.
 
@@ -109,31 +109,31 @@ Deletes the specified rows from the server and table.
 
 ---
 
-## `destroy()`
+## `destroy()` {#met-destroy}
 
 Completely removes the table from its container.
 
 ---
 
-## `getChildRow(row)`
+## `getChildRow(row)` {#met-getchildrow}
 
 Returns the child row for a table row. Used to add custom content to the child row.
 
 ---
 
-## `getRowByKey(key)`
+## `getRowByKey(key)` {#met-getrowbykey}
 
 Returns the jQuery row object for a record by its key.
 
 ---
 
-## `isChildRowOpen(row)`
+## `isChildRowOpen(row)` {#met-ischildrowopen}
 
 Returns `true` if the child row is open for the specified row.
 
 ---
 
-## `load(postData, completeCallback)`
+## `load(postData, completeCallback)` {#met-load}
 
 Loads records from the server.
 
@@ -148,13 +148,13 @@ $('#PersonTable').jtable('load', { CityId: 2, Name: 'Halil' });
 
 ---
 
-## `openChildRow(row)`
+## `openChildRow(row)` {#met-openchildrow}
 
 Opens a child row for a table row. Used to show custom content.
 
 ---
 
-## `openChildTable(row, tableOptions, opened)`
+## `openChildTable(row, tableOptions, opened)` {#met-openchildtable}
 
 Opens a child table for a table row.
 
@@ -224,7 +224,7 @@ Phones: {
 
 ---
 
-## `reload(completeCallback)`
+## `reload(completeCallback)` {#met-reload}
 
 Reloads records from the server using the last `postData`.
 
@@ -233,7 +233,7 @@ Reloads records from the server using the last `postData`.
 
 ---
 
-## `selectedRows()`
+## `selectedRows()` {#met-selectedrows}
 
 Returns all selected rows as a jQuery selection.
 
@@ -249,7 +249,7 @@ $selectedRows.each(function () {
 
 ---
 
-## `selectRows(rows)`
+## `selectRows(rows)` {#met-selectrows}
 
 Selects the specified rows.
 
@@ -258,13 +258,13 @@ Selects the specified rows.
 
 ---
 
-## `showCreateForm()`
+## `showCreateForm()` {#met-showcreateform}
 
 Programmatically opens a "create new record" form dialog.
 
 ---
 
-## `updateRecord(options)`
+## `updateRecord(options)` {#met-updaterecord}
 
 Updates an existing record on the table programmatically.
 

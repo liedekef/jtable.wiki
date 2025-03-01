@@ -18,13 +18,13 @@
 
 ---
 
-## `closeRequested(event, data)`
+## `closeRequested(event, data)` {#event-closerequested}
 
 This event is raised when the user clicks the close button/icon of the table. The close button is shown if [`showCloseButton`](#genopt-showclosebutton) is set to `true`.
 
 ---
 
-## `formClosed(event, data)`
+## `formClosed(event, data)` {#event-formclosed}
 
 This event is raised when an edit or create form dialog is closed.
 
@@ -35,7 +35,7 @@ This event is raised when an edit or create form dialog is closed.
 
 ---
 
-## `formCreated(event, data)`
+## `formCreated(event, data)` {#event-formcreated}
 
 This event is raised when an edit or create form is created for a record.
 
@@ -47,7 +47,7 @@ This event is raised when an edit or create form is created for a record.
 
 ---
 
-## `formSubmitting(event, data)`
+## `formSubmitting(event, data)` {#event-formsubmitting}
 
 This event is raised when the save/submit button is clicked for a create or edit form.
 
@@ -61,13 +61,13 @@ This event is raised when the save/submit button is clicked for a create or edit
 
 ---
 
-## `loadingRecords(event, data)`
+## `loadingRecords(event, data)` {#event-loadingrecords}
 
 This event is raised just before an AJAX request to load records from the server.
 
 ---
 
-## `recordAdded(event, data)`
+## `recordAdded(event, data)` {#event-recordadded}
 
 This event is raised when a user successfully creates and saves a new record.
 
@@ -77,7 +77,7 @@ This event is raised when a user successfully creates and saves a new record.
 
 ---
 
-## `recordDeleted(event, data)`
+## `recordDeleted(event, data)` {#event-recorddeleted}
 
 This event is raised when a user successfully deletes a record.
 
@@ -88,7 +88,7 @@ This event is raised when a user successfully deletes a record.
 
 ---
 
-## `recordsLoaded(event, data)`
+## `recordsLoaded(event, data)` {#event-recordsloaded}
 
 This event is raised when jTable loads records from the server and refreshes the table.
 
@@ -98,7 +98,7 @@ This event is raised when jTable loads records from the server and refreshes the
 
 ---
 
-## `recordUpdated(event, data)`
+## `recordUpdated(event, data)` {#event-recordupdated}
 
 This event is raised when a user successfully updates a record.
 
@@ -109,7 +109,7 @@ This event is raised when a user successfully updates a record.
 
 ---
 
-## `rowInserted(event, data)`
+## `rowInserted(event, data)` {#event-rowinserted}
 
 This event is raised when a row is inserted into the table.
 
@@ -120,7 +120,7 @@ This event is raised when a row is inserted into the table.
 
 ---
 
-## `rowsRemoved(event, data)`
+## `rowsRemoved(event, data)` {#event-rowsremoved}
 
 This event is raised when rows are removed from the table.
 
@@ -130,7 +130,7 @@ This event is raised when rows are removed from the table.
 
 ---
 
-## `rowUpdated(event, data)`
+## `rowUpdated(event, data)` {#event-rowupdated}
 
 This event is raised when a row is updated.
 
@@ -140,7 +140,7 @@ This event is raised when a row is updated.
 
 ---
 
-## `selectionChanged(event, data)`
+## `selectionChanged(event, data)` {#event-selectionchanged}
 
 This event is raised when the selected rows on the table change.
 
