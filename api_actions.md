@@ -1,9 +1,9 @@
 # jTable API Reference - Actions
 
-- [listAction](#act-listaction)
-- [createAction](#act-createaction)
-- [updateAction](#act-updateaction)
-- [deleteAction](#act-deleteaction)
+- [listAction](#listaction)
+- [createAction](#createaction)
+- [updateAction](#updateaction)
+- [deleteAction](#deleteaction)
 
 ---
 
@@ -28,7 +28,7 @@ An action value can be a **URL string** or a **function**. See each action for d
 
 ---
 
-## `listAction` {#act-listaction}
+## listAction
 
 - **Type**: URL string or function
 - **Default**: None
@@ -99,7 +99,7 @@ listAction: function (postData, jtParams) {
 
 ---
 
-## `createAction` {#act-createaction}
+## createAction
 
 - **Type**: URL string or function
 - **Default**: None
@@ -147,7 +147,7 @@ createAction: function (postData) {
 
 ---
 
-## `updateAction` {#act-updateaction}
+## updateAction
 
 - **Type**: URL string or function
 - **Default**: None
@@ -195,7 +195,7 @@ updateAction: function (postData) {
 
 ---
 
-## `deleteAction` {#act-deleteaction}
+## deleteAction
 
 - **Type**: URL string or function
 - **Default**: None
