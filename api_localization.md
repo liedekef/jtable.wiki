@@ -43,10 +43,10 @@ messages: {
     gotoPageLabel: 'Go to page',
     canNotDeletedRecords: 'Cannot delete {0} of {1} records!',
     deleteProggress: 'Deleted {0} of {1} records, processing...',
-    sortingInfoPrefix: 'Applied table sorting: ',
+    sortingInfoPrefix: 'Sorting applied: ',
     ascending: 'Ascending',
     descending: 'Descending',
-    sortingInfoNone: 'No table sorting applied',
+    sortingInfoNone: 'No sorting applied',
 }
 ```
 
