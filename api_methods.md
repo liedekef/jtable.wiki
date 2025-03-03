@@ -10,6 +10,7 @@
 - [destroy](#destroy)
 - [getChildRow](#getchildrow)
 - [getRowByKey](#getrowbykey)
+- [getSortingInfo](#getsortinginfo)
 - [invertRowSelection](#invertrowselection)
 - [isChildRowOpen](#ischildrowopen)
 - [load](#load)
@@ -135,6 +136,12 @@ Returns the child row for a table row. Used to add custom content to the child r
 ## getRowByKey
 
 Returns the jQuery row object for a record by its key.
+
+---
+
+## getSortingInfo
+
+Returns an array of fieldnames with their current sorting (ASC/DESC).
 
 ---
 
