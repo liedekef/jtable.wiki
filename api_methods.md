@@ -28,6 +28,9 @@
 
 This method is used to add a new record to the table programmatically.
 
+### Syntax:
+addRecord(options)
+
 ### Parameters:
 - **record**: The record object to add (required).
 - **clientOnly** (boolean, default: `false`): If `true`, the record is only added to the table, not to the server.
@@ -58,13 +61,21 @@ $('#StudentTableContainer').jtable('addRecord', {
 
 ## closeChildRow
 
-Closes an open child row for a table row. Used internally by jTable to close child tables.
+Closes an open child row for a table row. Used internally by jTable to close child tables. See [openChildRow](#openchildrow).
 
+### Syntax:
+closeChildRow(row)
+
+### Parameters:
+- **row**: The jQuery row object.
 ---
 
 ## closeChildTable
 
 Closes an open child table for a table row.
+
+### Syntax:
+closeChildTable(row, closed)
 
 ### Parameters:
 - **row**: The jQuery row object.
@@ -76,6 +87,9 @@ Closes an open child table for a table row.
 
 Changes the visibility of a column.
 
+### Syntax:
+changeColumnVisibility(columnName, visibility)
+
 ### Parameters:
 - **columnName**: The name of the column.
 - **visibility**: Can be `'fixed'`, `'visible'`, or `'hidden'`.
@@ -85,6 +99,9 @@ Changes the visibility of a column.
 ## deleteRecord
 
 Deletes an existing record from the table programmatically.
+
+### Syntax:
+deleteRecord(options)
 
 ### Parameters:
 - **key**: The key (ID) of the record to delete (required).
@@ -105,7 +122,10 @@ $('#StudentTableContainer').jtable('deleteRecord', {
 
 ## deleteRows
 
-Deletes the specified rows from the server and table.
+Deletes the specified rows from the server and table. This method can be combined with selectedRows method. Thus, you can get selected rows and pass to deleteRows method to delete them
+
+### Syntax:
+deleteRows(rows)
 
 ### Parameters:
 - **rows**: A jQuery selection of rows to delete.
@@ -115,6 +135,9 @@ Deletes the specified rows from the server and table.
 ## deselectRows
 
 Deselects the specified rows from the table.
+
+### Syntax:
+deleteRows(rows)
 
 ### Parameters:
 - **rows**: A jQuery selection of rows to deselect.
@@ -131,11 +154,20 @@ Completely removes the table from its container.
 
 Returns the child row for a table row. Used to add custom content to the child row.
 
+### Syntax:
+getChildRow(row)
+
+### Parameters:
+- **row**: The jQuery row object.
+
 ---
 
 ## getRowByKey
 
-Returns the jQuery row object for a record by its key.
+Returns the jQuery row object for a record via the key field's value of the record key.
+
+### Syntax:
+getRowByKey(keyValue)
 
 ---
 
@@ -149,6 +181,9 @@ Returns an array of fieldnames with their current sorting (ASC/DESC).
 
 Inverts the selection state of the specified row in the table.
 
+### Syntax:
+invertRowSelection(row)
+
 ### Parameters:
 - **row**: A jQuery row to invert.
 
@@ -158,6 +193,12 @@ Inverts the selection state of the specified row in the table.
 
 Returns `true` if the child row is open for the specified row.
 
+### Syntax:
+isChildRowOpen(row)
+
+### Parameters:
+- **row**: A jQuery row to check.
+
 ---
 
 ## load
@@ -166,7 +207,7 @@ Loads records from the server.
 
 ### Parameters:
 - **postData**: Optional data to send to the server.
-- **completeCallback**: Callback function called when loading is complete.
+- **completeCallback**: Optional callback function called when loading is complete.
 
 ### Example:
 ```javascript
@@ -180,6 +221,12 @@ If parameters are given via the load-call and the same parameters exist in the l
 ## openChildRow
 
 Opens a child row for a table row. Used to show custom content.
+
+### Syntax:
+openChildRow(row)
+
+### Parameters:
+- **row**: A jQuery row for which to open a child row.
 
 ---
 
@@ -258,7 +305,7 @@ Phones: {
 Reloads records from the server using the last `postData`.
 
 ### Parameters:
-- **completeCallback**: Callback function called when reloading is complete.
+- **completeCallback**: Optional callback function called when reloading is complete.
 
 ---
 
@@ -282,6 +329,9 @@ $selectedRows.each(function () {
 
 Selects the specified rows.
 
+### Syntax:
+selectRows(rows)
+
 ### Parameters:
 - **rows**: A jQuery selection of rows to select.
 
@@ -296,6 +346,9 @@ Programmatically opens a "create new record" form dialog.
 ## updateRecord
 
 Updates an existing record on the table programmatically.
+
+### Syntax:
+updateRecord(options)
 
 ### Parameters:
 - **record**: The record object to update (required).

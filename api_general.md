@@ -63,7 +63,7 @@ To disable column resizing for all jTable instances:
 ```javascript
 <script type="text/javascript" src="/Scripts/jtable/jquery.jtable.js">
 <script type="text/javascript">
-    $.hik.jtable.prototype.options.columnResizable = false;
+    $.jTable.prototype.options.columnResizable = false;
 </script>
 ```
 
@@ -73,7 +73,7 @@ To set multiple options:
 ```javascript
 <script type="text/javascript" src="/Scripts/jtable/jquery.jtable.js">
 <script type="text/javascript">
-    $.extend(true, $.hik.jtable.prototype.options, {
+    $.extend(true, $.jTable.prototype.options, {
         columnResizable: false,
         animationsEnabled: false,
         ajaxSettings: {
