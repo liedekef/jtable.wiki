@@ -17,6 +17,7 @@
 - [openChildRow](#openchildrow)
 - [openChildTable](#openchildtable)
 - [reload](#reload)
+- [resetSorting](#resetsorting)
 - [selectedRows](#selectedrows)
 - [selectRows](#selectrows)
 - [showCreateForm](#showcreateform)
@@ -306,6 +307,12 @@ Reloads records from the server using the last `postData`.
 
 ### Parameters:
 - **completeCallback**: Optional callback function called when reloading is complete.
+
+---
+
+## resetSorting
+
+Resets the table sorting to its default defined settings.
 
 ---
 

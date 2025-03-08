@@ -18,6 +18,7 @@
 - [messages](#messages)
 - [multiselect](#multiselect)
 - [multiSorting](#multisorting)
+- [multiSortingCtrlKey](#multisortingctrlkey)
 - [openChildAsAccordion](#openchildasaccordion)
 - [paging](#paging)
 - [pageList](#pagelist)
@@ -244,6 +245,13 @@ deleteConfirmation: function(data) {
 
 ---
 
+### multiSortingCtrlKey
+- **Type**: Boolean
+- **Default**: `false`
+- **Description**: Restore old behavior of needing to hold down the Ctrl-key for multi-column sorting.
+
+---
+
 ### openChildAsAccordion
 - **Type**: Boolean
 - **Default**: `false`
@@ -334,6 +342,13 @@ deleteConfirmation: function(data) {
 - **Type**: Boolean
 - **Default**: `false`
 - **Description**: Indicates whether jTable allows sorting.
+
+---
+
+### sortingInfoReset
+- **Type**: Boolean
+- **Default**: `True`
+- **Description**: If true, a button will be shown next to the sorting info to reset the sorting to its default next to the sorting info. Only works if sortingInfoSelector is set.
 
 ---
 
