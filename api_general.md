@@ -314,7 +314,7 @@ deleteConfirmation: function(data) {
 ### saveUserPreferencesMethod
 - **Type**: String
 - **Default**: `localstorage`
-- **Description**: Indicates how jTable saves/loads user preferences. Options:
+- **Description**: Indicates how jTable saves/loads user preferences. Possible values:
   - `'localstorage'`: Store user preferences in browser local storage (default and preferred)
   - `'cookie'`: Store user preferences in cookies. You need to load the jQuery [js-cookie](https://github.com/js-cookie/js-cookie) plugin first for this to work
 
