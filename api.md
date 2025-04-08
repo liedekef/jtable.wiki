@@ -64,6 +64,7 @@ To initialize a **jTable** instance, you can call the `jtable` method in the `re
 - [pageSizes](api_general#pagesizes)
 - [pageSizeChangeArea](api_general#pagesizechangearea)
 - [saveUserPreferences](api_general#saveuserpreferences)
+- [saveUserPreferencesMethod](api_general#saveuserpreferencesmethod)
 - [selecting](api_general#selecting)
 - [selectingCheckboxes](api_general#selectingcheckboxes)
 - [selectOnRowClick](api_general#selectonrowclick)

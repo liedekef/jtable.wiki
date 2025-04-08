@@ -27,6 +27,7 @@
 - [pageSizeChangeArea](#pagesizechangearea)
 - [roomForSortableIcon](#roomforsortableicon)
 - [saveUserPreferences](#saveuserpreferences)
+- [saveUserPreferencesMethod](#saveuserpreferencesmethod)
 - [selecting](#selecting)
 - [selectingCheckboxes](#selectingcheckboxes)
 - [selectOnRowClick](#selectonrowclick)
@@ -307,6 +308,15 @@ deleteConfirmation: function(data) {
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether jTable saves/loads user preferences (e.g., resized columns).
+
+---
+
+### saveUserPreferencesMethod
+- **Type**: String
+- **Default**: `localstorage`
+- **Description**: Indicates how jTable saves/loads user preferences. Options:
+  - `'localstorage'`: Store user preferences in browser local storage (default and preferred)
+  - `'cookies'`: Store user preferences in cookies. You need to load the jQuery [js-cookie](https://github.com/js-cookie/js-cookie) plugin first for this to work
 
 ---
 
