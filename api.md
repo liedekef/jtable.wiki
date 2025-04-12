@@ -57,6 +57,7 @@ To initialize a **jTable** instance, you can call the `jtable` method in the `re
 - [messages](api_general#messages)
 - [multiselect](api_general#multiselect)
 - [multiSorting](api_general#multisorting)
+- [multiSortingCtrlKey](api_general#multisortingctrlkey)
 - [openChildAsAccordion](api_general#openchildasaccordion)
 - [paging](api_general#paging)
 - [pageList](api_general#pagelist)

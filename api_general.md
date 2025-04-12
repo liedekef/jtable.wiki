@@ -248,8 +248,8 @@ deleteConfirmation: function(data) {
 
 ### multiSortingCtrlKey
 - **Type**: Boolean
-- **Default**: `false`
-- **Description**: Restore old behavior of needing to hold down the Ctrl-key for multi-column sorting.
+- **Default**: `true`
+- **Description**: If true you need to hold down the Ctrl-key for multi-column sorting. If false, you need to select/deselect the columns for multisort by clicking on those.
 
 ---
 
