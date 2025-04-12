@@ -365,7 +365,7 @@ deleteConfirmation: function(data) {
 ### sortingInfoSelector
 - **Type**: String
 - **Default**: `''`
-- **Description**: if not empty, it should be a jquery selector where the current applied table sorting will be displayed
+- **Description**: if not empty, it should be a jquery selector where the current applied table sorting will be displayed. The localized messages sortingInfoPrefix and sortingInfoSuffix are used too.
 
 ---
 

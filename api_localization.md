@@ -44,6 +44,7 @@ messages: {
     canNotDeletedRecords: 'Cannot delete {0} of {1} records!',
     deleteProggress: 'Deleted {0} of {1} records, processing...',
     sortingInfoPrefix: 'Sorting applied: ',
+    sortingInfoSuffix: '',
     ascending: 'Ascending',
     descending: 'Descending',
     sortingInfoNone: 'No sorting applied',

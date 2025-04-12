@@ -71,6 +71,8 @@ To initialize a **jTable** instance, you can call the `jtable` method in the `re
 - [selectOnRowClick](api_general#selectonrowclick)
 - [showCloseButton](api_general#showclosebutton)
 - [sorting](api_general#sorting)
+- [sortingInfoReset](api_general#sortinginforeset)
+- [sortingInfoSelector](api_general#sortinginfoselector)
 - [tableId](api_general#tableid)
 - [title](api_general#title)
 - [toolbar](api_general#toolbar)
