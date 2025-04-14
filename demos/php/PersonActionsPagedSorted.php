@@ -18,17 +18,18 @@ try
 		$result = mysql_query("SELECT * FROM people ORDER BY " . $_GET["jtSorting"] . " LIMIT " . $_GET["jtStartIndex"] . "," . $_GET["jtPageSize"] . ";");
 		
 		//Add all records to an array
-		$rows = array();
+		$rows = [];
 		while($row = mysql_fetch_array($result))
 		{
 		    $rows[] = $row;
 		}
 
 		//Return result to jTable
-		$jTableResult = array();
-		$jTableResult['Result'] = "OK";
-		$jTableResult['TotalRecordCount'] = $recordCount;
-		$jTableResult['Records'] = $rows;
+        $jTableResult = [
+            'Result' => "OK",
+            'TotalRecordCount' => $recordCount,
+            'Records' => $rows
+        ];
 		print json_encode($jTableResult);
 	}
 	//Creating a new record (createAction)
@@ -42,9 +43,10 @@ try
 		$row = mysql_fetch_array($result);
 
 		//Return result to jTable
-		$jTableResult = array();
-		$jTableResult['Result'] = "OK";
-		$jTableResult['Record'] = $row;
+        $jTableResult = [
+            'Result' => "OK",
+            'Record' => $row
+        ];
 		print json_encode($jTableResult);
 	}
 	//Updating a record (updateAction)
@@ -54,8 +56,9 @@ try
 		$result = mysql_query("UPDATE people SET Name = '" . $_POST["Name"] . "', Age = " . $_POST["Age"] . " WHERE PersonId = " . $_POST["PersonId"] . ";");
 
 		//Return result to jTable
-		$jTableResult = array();
-		$jTableResult['Result'] = "OK";
+        $jTableResult = [
+            'Result' => "OK",
+        ];
 		print json_encode($jTableResult);
 	}
 	//Deleting a record (deleteAction)
@@ -65,8 +68,9 @@ try
 		$result = mysql_query("DELETE FROM people WHERE PersonId = " . $_POST["PersonId"] . ";");
 
 		//Return result to jTable
-		$jTableResult = array();
-		$jTableResult['Result'] = "OK";
+        $jTableResult = [
+            'Result' => "OK",
+        ];
 		print json_encode($jTableResult);
 	}
 
@@ -77,9 +81,10 @@ try
 catch(Exception $ex)
 {
     //Return error message
-	$jTableResult = array();
-	$jTableResult['Result'] = "ERROR";
-	$jTableResult['Message'] = $ex->getMessage();
+    $jTableResult = [
+        'Result' => "ERROR",
+        'Messag' => $ex->getMessage(),
+        ];
 	print json_encode($jTableResult);
 }
 	

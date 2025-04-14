@@ -127,16 +127,17 @@ Here are sample server-side codes for **listAction** in PHP:
 $result = mysql_query("SELECT * FROM people;");
 
 //Add all records to an array
-$rows = array();
+$rows = [];
 while($row = mysql_fetch_array($result))
 {
     $rows[] = $row;
 }
 
 //Return result to jTable
-$jTableResult = array();
-$jTableResult['Result'] = "OK";
-$jTableResult['Records'] = $rows;
+$jTableResult = [
+    'Result' => "OK",
+    'Records' => $rows
+];
 print json_encode($jTableResult);
 ```
 
@@ -177,9 +178,10 @@ $result = mysql_query("SELECT * FROM people WHERE PersonId = LAST_INSERT_ID();")
 $row = mysql_fetch_array($result);
 
 //Return result to jTable
-$jTableResult = array();
-$jTableResult['Result'] = "OK";
-$jTableResult['Record'] = $row;
+$jTableResult = [
+    'Result' => "OK",
+    'Record' => $row
+];
 print json_encode($jTableResult);
 ```
 
@@ -211,8 +213,9 @@ Here are sample server-side codes for **updateAction** in PHP:
 $result = mysql_query("UPDATE people SET Name = '" . $_POST["Name"] . "', Age = " . $_POST["Age"] . " WHERE PersonId = " . $_POST["PersonId"] . ";");
 
 //Return result to jTable
-$jTableResult = array();
-$jTableResult['Result'] = "OK";
+$jTableResult = [
+    'Result' => "OK"
+];
 print json_encode($jTableResult);
 ```
 
@@ -242,8 +245,9 @@ Here are sample server-side codes for **deleteAction** in PHP:
 $result = mysql_query("DELETE FROM people WHERE PersonId = " . $_POST["PersonId"] . ";");
 
 //Return result to jTable
-$jTableResult = array();
-$jTableResult['Result'] = "OK";
+$jTableResult = [
+    'Result' => "OK"
+];
 print json_encode($jTableResult);
 ```
 
