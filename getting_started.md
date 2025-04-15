@@ -124,11 +124,11 @@ Here are sample server-side codes for **listAction** in PHP:
 
 ```php
 //Get records from database
-$result = mysql_query("SELECT * FROM people;");
+$result = mysqli_query("SELECT * FROM people;");
 
 //Add all records to an array
 $rows = [];
-while($row = mysql_fetch_array($result))
+while($row = mysqli_fetch_array($result))
 {
     $rows[] = $row;
 }
@@ -171,11 +171,11 @@ Here are sample server-side codes for **createAction** in PHP:
 
 ```php
 //Insert record into database
-$result = mysql_query("INSERT INTO people(Name, Age, RecordDate) VALUES('" . $_POST["Name"] . "', " . $_POST["Age"] . ",now());");
+$result = mysqli_query("INSERT INTO people(Name, Age, RecordDate) VALUES('" . $_POST["Name"] . "', " . $_POST["Age"] . ",now());");
 
 //Get last inserted record (to return to jTable)
-$result = mysql_query("SELECT * FROM people WHERE PersonId = LAST_INSERT_ID();");
-$row = mysql_fetch_array($result);
+$result = mysqli_query("SELECT * FROM people WHERE PersonId = LAST_INSERT_ID();");
+$row = mysqli_fetch_array($result);
 
 //Return result to jTable
 $jTableResult = [
@@ -210,7 +210,7 @@ Here are sample server-side codes for **updateAction** in PHP:
 
 ```php
 //Update record in database
-$result = mysql_query("UPDATE people SET Name = '" . $_POST["Name"] . "', Age = " . $_POST["Age"] . " WHERE PersonId = " . $_POST["PersonId"] . ";");
+$result = mysqli_query("UPDATE people SET Name = '" . $_POST["Name"] . "', Age = " . $_POST["Age"] . " WHERE PersonId = " . $_POST["PersonId"] . ";");
 
 //Return result to jTable
 $jTableResult = [
@@ -242,7 +242,7 @@ Here are sample server-side codes for **deleteAction** in PHP:
 
 ```php
 //Delete from database
-$result = mysql_query("DELETE FROM people WHERE PersonId = " . $_POST["PersonId"] . ";");
+$result = mysqli_query("DELETE FROM people WHERE PersonId = " . $_POST["PersonId"] . ";");
 
 //Return result to jTable
 $jTableResult = [

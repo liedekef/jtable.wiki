@@ -3,18 +3,18 @@
 try
 {
 	//Open database connection
-	$con = mysql_connect("localhost","root","");
-	mysql_select_db("jtabletestdb", $con);
+	$con = mysqli_connect("localhost","root","");
+	mysqli_select_db("jtabletestdb", $con);
 
 	//Getting records (listAction)
 	if($_GET["action"] == "list")
 	{
 		//Get records from database
-		$result = mysql_query("SELECT * FROM people;");
+		$result = mysqli_query("SELECT * FROM people;");
 		
 		//Add all records to an array
 		$rows = [];
-		while($row = mysql_fetch_array($result))
+		while($row = mysqli_fetch_array($result))
 		{
 		    $rows[] = $row;
 		}
@@ -30,11 +30,11 @@ try
 	else if($_GET["action"] == "create")
 	{
 		//Insert record into database
-		$result = mysql_query("INSERT INTO people(Name, Age, RecordDate) VALUES('" . $_POST["Name"] . "', " . $_POST["Age"] . ",now());");
+		$result = mysqli_query("INSERT INTO people(Name, Age, RecordDate) VALUES('" . $_POST["Name"] . "', " . $_POST["Age"] . ",now());");
 		
 		//Get last inserted record (to return to jTable)
-		$result = mysql_query("SELECT * FROM people WHERE PersonId = LAST_INSERT_ID();");
-		$row = mysql_fetch_array($result);
+		$result = mysqli_query("SELECT * FROM people WHERE PersonId = LAST_INSERT_ID();");
+		$row = mysqli_fetch_array($result);
 
 		//Return result to jTable
         $jTableResult = [
@@ -47,7 +47,7 @@ try
 	else if($_GET["action"] == "update")
 	{
 		//Update record in database
-		$result = mysql_query("UPDATE people SET Name = '" . $_POST["Name"] . "', Age = " . $_POST["Age"] . " WHERE PersonId = " . $_POST["PersonId"] . ";");
+		$result = mysqli_query("UPDATE people SET Name = '" . $_POST["Name"] . "', Age = " . $_POST["Age"] . " WHERE PersonId = " . $_POST["PersonId"] . ";");
 
 		//Return result to jTable
         $jTableResult = [
@@ -59,7 +59,7 @@ try
 	else if($_GET["action"] == "delete")
 	{
 		//Delete from database
-		$result = mysql_query("DELETE FROM people WHERE PersonId = " . $_POST["PersonId"] . ";");
+		$result = mysqli_query("DELETE FROM people WHERE PersonId = " . $_POST["PersonId"] . ";");
 
 		//Return result to jTable
         $jTableResult = [
@@ -69,7 +69,7 @@ try
 	}
 
 	//Close database connection
-	mysql_close($con);
+	mysqli_close($con);
 
 }
 catch(Exception $ex)
