@@ -242,8 +242,7 @@ deleteConfirmation: function(data) {
 ### multiSorting
 - **Type**: Boolean
 - **Default**: `false`
-- **Description**: Indicates whether jTable allows users to sort by multiple columns. If this option is set to true, User can perform multiple sorting by holding CTRL key, see [multiSortingCtrlKey](#multisortingctrlkey).
-
+- **Description**: Indicates whether jTable allows users to sort by multiple columns. If this option is set to true, User can perform multiple sorting by holding CTRL key, see [multiSortingCtrlKey](#multisortingctrlkey).  
 If user selects multiple column for sorting, jTable sends column names seperated by comma as like 'Name DESC,BirthDay ASC'. See [listAction](api_actions#listaction) for more information.
 
 ---
