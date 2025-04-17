@@ -263,7 +263,7 @@ deleteConfirmation: function(data) {
 ### paging
 - **Type**: Boolean
 - **Default**: `false`
-- **Description**: Indicates whether jTable uses paging.
+- **Description**: Indicates whether jTable uses paging. See [listAction](api_actions#listaction) for more information.
 
 ---
 
