@@ -192,7 +192,15 @@ deleteConfirmation: function(data) {
 ### jqueryuiTheme
 - **Type**: Boolean
 - **Default**: `false`
-- **Description**: If `true`, jTable uses jQueryUI's color schema and styles.
+- **Description**: If `true`, jTable uses jQueryUI's color schema and styles.  
+jTable has it's own themes those can be used easily. But, you may want to use color schema and styles of your jQueryUI as jTable's theme. So, this option can be used to declare jTable to use jQueryUI's colors and styles. To do it, set jqueryuiTheme: true in your jTable initialization code and include needed css files to your page as shown below:
+```
+<!-- jQueryUI's css file -->
+<link href=".../jqueryUi/themes/redmond/jquery-ui-1.10.1.custom.min.css")" rel="stylesheet" type="text/css" />
+<!-- jTable's jQueryUi css file -->
+<link href=".../jtable/themes/jqueryui/jtable_jqueryui.css")" rel="stylesheet" type="text/css" />
+```
+jQueryUI has a powerful theme system. You can create your own theme on [https://jqueryui.com/themeroller/](https://jqueryui.com/themeroller/).
 
 ---
 ### listQueryParams
@@ -280,7 +288,10 @@ If user selects multiple column for sorting, jTable sends column names seperated
 ### pageSize
 - **Type**: Number
 - **Default**: `10`
-- **Description**: Number of rows per page.
+- **Description**: Number of rows per page. pageSize option can be changed later as like below:
+```javascript
+$('#MyTableContainer').jtable('option', 'pageSize', 20);
+```
 
 ---
 
@@ -308,7 +319,8 @@ If user selects multiple column for sorting, jTable sends column names seperated
 ### saveUserPreferences
 - **Type**: Boolean
 - **Default**: `true`
-- **Description**: Indicates whether jTable saves/loads user preferences (e.g., resized columns).
+- **Description**: Indicates whether jTable saves/loads user preferences (e.g., resized columns).  
+Saving/restoring preferences are based on a hashed value that is generated using [tableId](#tableid), all column names and total column count. So, changing columns will change the hash and user preferences are reset.
 
 ---
 
@@ -395,7 +407,7 @@ If user selects multiple column for sorting, jTable sends column names seperated
       items: []
   }
   ```
-- **Description**: Controls the jTable toolbar and its items.
+- **Description**: Controls the jTable toolbar and its items. By default, only item in toolbar is 'Add new record' item (it's added by jTable if you define [createAction](#createaction)). Using this option, you can add custom items
 
 Example:
 ```javascript
@@ -409,6 +421,12 @@ toolbar: {
     }]
 }
 ```
+icon, text and click are optional. But you must define 'icon' or 'text', otherwise jTable can not show the toolbar item. In the click function, you can write your custom javascript codes.  
+
+You can also use some additional options for each toolbar item:  
+
+cssClass: Used to add custom css classes to toolbar item.  
+tooltip: Used to set a tool tip for this item. jTable sets HTML 'title' attribute.
 
 ---
 
