@@ -407,7 +407,7 @@ Saving/restoring preferences are based on a hashed value that is generated using
       items: []
   }
   ```
-- **Description**: Controls the jTable toolbar and its items. By default, only item in toolbar is 'Add new record' item (it's added by jTable if you define [createAction](#createaction)). Using this option, you can add custom items
+- **Description**: Controls the jTable toolbar and its items. By default, only item in toolbar is 'Add new record' item (it's added by jTable if you define [createAction](api_actions#createaction)). Using this option, you can add custom items
 
 Example:
 ```javascript
