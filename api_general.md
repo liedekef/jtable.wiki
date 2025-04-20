@@ -147,14 +147,23 @@ To set multiple options:
 ### deleteConfirmation
 - **Type**: Boolean or Function
 - **Default**: `true`
-- **Description**: Controls the delete confirmation process. If a function, it can customize the confirmation message and behavior.
+- **Description**: Controls the delete confirmation process. If true, the confirmation text is taken from the localization option messages.deleteConfirmation (see [api_localization](api_localization.md)). If a function, it can customize the confirmation message and behavior.
 
-Example:
+Function example:
 ```javascript
 deleteConfirmation: function(data) {
     data.deleteConfirmMessage = 'Are you sure to delete person ' + data.record.Name + '?';
 }
 ```
+If a function, the function argument ("data" in the example above) has some properties to control confirmation process:
+
+* row: A jQuery selection for deleting row element.
+* record: Actual deleting record. For example, you can get Name property of record as data.record.Name.
+* cancel: You can set data.cancel to true to cancel delete process (default value is false).
+* cancelMessage: If you cancelled delete process, you can show a message to user that explains cancellation reason. If you don't want to show any message, just don't set it.
+* deleteConfirm: A boolean value indicates whether to show a delete confirmation message or not (default value is true).
+* deleteConfirmMessage: If confirmation enabled, you can set a custom confirmation message.
+
 
 ---
 
