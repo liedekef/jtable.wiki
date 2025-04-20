@@ -167,20 +167,6 @@ If a function, the function argument ("data" in the example above) has some prop
 
 ---
 
-### dialogShowEffect
-- **Type**: String
-- **Default**: `'fade'`
-- **Description**: jQueryUI effect used when opening a dialog. Options include `'blind'`, `'bounce'`, `'clip'`, etc.
-
----
-
-### dialogHideEffect
-- **Type**: String
-- **Default**: `'fade'`
-- **Description**: jQueryUI effect used when closing a dialog.
-
----
-
 ### formDialogWidth
 - **Type**: css-width
 - **Default**: ''
@@ -191,7 +177,7 @@ If a function, the function argument ("data" in the example above) has some prop
 ### gotoPageArea
 - **Type**: String
 - **Default**: `'combobox'`
-- **Description**: Determines how to show the 'go to page' input. Options:
+- **Description**: Determines how to show the 'go to page' input. Possible values:
   - `'combobox'`: Show a combobox with all pages.
   - `'textbox'`: Show a text box.
   - `'none'`: Do not show the input.
@@ -288,7 +274,7 @@ If user selects multiple column for sorting, jTable sends column names seperated
 ### pageList
 - **Type**: String
 - **Default**: `'normal'`
-- **Description**: Determines the type of page list. Options:
+- **Description**: Determines the type of page list. Possible values:
   - `'minimal'`: Show only first, previous, next, and last links.
   - `'normal'`: Show page numbers in addition to 'minimal'.
 
