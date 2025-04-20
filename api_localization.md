@@ -13,7 +13,7 @@ You can localize jTable by including a localization script after the jTable scri
 <script type="text/javascript" src="/Scripts/jtable/localization/jquery.jtable.tr.js"></script>
 ```
 
-The example above shows Turkish (`tr`) localization. You can find localization files for various languages or create your own. If you create a new localization file, consider sharing it with the jTable community on [GitHub](https://github.com/hikalkan/jtable).
+The example above shows Turkish (`tr`) localization. You can find localization files for various languages or create your own. If you create a new localization file, consider sharing it with the jTable community on [GitHub](https://github.com/liedekef/jtable).
 
 ---
 
@@ -95,5 +95,5 @@ $('#PersonTable').jtable({
 To set localized messages for all jTable instances on your website:
 
 ```javascript
-$.extend(true, $.hik.jtable.prototype.options.messages, turkishMessages);
+$.extend(true, $.jTable.prototype.options.messages, turkishMessages);
 ```
