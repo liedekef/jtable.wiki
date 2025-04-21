@@ -44,8 +44,8 @@ addRecord(options)
 ```javascript
 $('#StudentTableContainer').jtable('addRecord', {
     record: {
-        Name: 'Halil Ibrahim Kalkan',
-        EmailAddress: 'hikalkan@example.com',
+        Name: 'My full Student name',
+        EmailAddress: 'test123@example.com',
         Password: '123',
         Gender: 'M',
         CityId: 4,
@@ -370,8 +370,8 @@ updateRecord(options)
 $('#StudentTableContainer').jtable('updateRecord', {
     record: {
         StudentId: 42,
-        Name: 'Halil Kalkan',
-        EmailAddress: 'hikalkan@example.com',
+        Name: 'My full Student name',
+        EmailAddress: 'test123@example.com',
         Password: '123456',
         Gender: 'M',
         CityId: 4,
