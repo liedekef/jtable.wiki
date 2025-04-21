@@ -1,4 +1,4 @@
-# jTable.org - A jQuery Plugin to Create AJAX-Based CRUD Tables
+# jTable - A jQuery Plugin to Create AJAX-Based CRUD Tables
 
 ## Getting Started
 
@@ -9,6 +9,8 @@ Here, I will examine a simple table implementation with **jTable**. Assume that 
 
 Surely, you don't have to work with SQL Server, or even with a DBMS. jTable does not care about any server-side technology.
 
+The demo sql for import into MySQL can be found [here](demos/db/jtabletestdb.sql)
+
 ### Dependencies
 **jTable** depends on **jQuery**. So, if you haven't yet, you must first download the latest version of jQuery from [jquery.com](http://www.jquery.com).
 
@@ -18,6 +20,14 @@ You can download jTable from the Releases section in Github.
 After downloading, you will have a folder structure like that:
 
 ![jTable folders](images/jtable-folders.png)
+
+### Demo DB and php files
+The demo sql for import into MySQL can be found [here](demos/db/jtabletestdb.sql)  
+The demo PHP files:  
+[jTableSimple.php](demos/php/jTableSimple.php)  
+[jTableSimplePagedSorted.php](demos/php/jTableSimplePagedSorted.php)  
+[PersonActions.php](demos/php/PersonActions.php)  
+[PersonActionsPagedSorted.php](demos/php/PersonActionsPagedSorted.php)  
 
 ### Creating Header
 Add these lines to the **HEAD** section of your HTML document:
