@@ -23,7 +23,7 @@ After downloading, you will have a folder structure like that:
 
 ### Demo DB and php files
 The demo sql for import into MySQL can be found [here](demos/db/jtabletestdb.sql)  
-The demo PHP files:  
+The demo PHP files (the head section needs to be updated to your path of jquery/theme/jTable):  
 [jTableSimple.php](demos/php/jTableSimple.php)  
 [jTableSimplePagedSorted.php](demos/php/jTableSimplePagedSorted.php)  
 [PersonActions.php](demos/php/PersonActions.php)  
