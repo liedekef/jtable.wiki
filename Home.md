@@ -1,4 +1,4 @@
 # jTable Documentation
 
-## [Getting Started](getting_started)
+## [Getting Started](Getting-Started)
 ## [API reference](api)
