@@ -20,7 +20,7 @@
 
 ## closeRequested
 
-This event is raised when the user clicks the close button/icon of the table. The close button is shown if [`showCloseButton`](#showclosebutton) is set to `true`.
+This event is raised when the user clicks the close button/icon of the table. The close button is shown if [`showCloseButton`](api_general#showclosebutton) is set to `true`.
 
 ---
 
