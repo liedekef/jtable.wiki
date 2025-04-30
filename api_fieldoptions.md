@@ -291,6 +291,7 @@ PhoneType: {
   - `'fixed'`: Always visible (cannot be hidden by the user).
   - `'visible'`: Visible by default (can be hidden by the user).
   - `'hidden'`: Hidden by default (can be shown by the user).
+  - `'separator'`: indicates this column is only used as a separator title in the sorting menu
 
 ---
 
