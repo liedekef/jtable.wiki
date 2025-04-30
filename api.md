@@ -34,7 +34,7 @@ To initialize a **jTable** instance, you can call the `jtable` method in the `re
 2. **Actions**: Define how to communicate from the client to the server.
 3. **Fields**: Define the structure of the record, create/edit forms, and table. A row in the table is called a "record," which must have fields like a relational database table.
 
-> **NOTE**: When you create a jTable instance, a table is created, but no data is loaded into the table. Use the [`load` method](api_methods#load) to load data. See the [Getting Started](getting_started) document for detailed usage.
+> **NOTE**: When you create a jTable instance, a table is created, but no data is loaded into the table. Use the [`load` method](api_methods#load) to load data. See the [Getting Started](Getting-Started) document for detailed usage.
 
 ---
 
