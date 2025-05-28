@@ -3,6 +3,9 @@
 - [addRecordButton](#addrecordbutton)
 - [ajaxSettings](#ajaxsettings)
 - [animationsEnabled](#animationsenabled)
+- [csvDelimiter](#csvdelimiter)
+- [csvExport](#csvexport)
+- [csvExportButton](#csvexportbutton)
 - [columnResizable](#columnresizable)
 - [columnSelectable](#columnselectable)
 - [defaultDateFormat](#defaultdateformat)
@@ -25,6 +28,10 @@
 - [pageSize](#pagesize)
 - [pageSizes](#pagesizes)
 - [pageSizeChangeArea](#pagesizechangearea)
+- [printExtraStyles](#printxxtrastyles)
+- [printMode](#printmode)
+- [printTable](#printtable)
+- [printTableButton](#printtablebutton)
 - [roomForSortableIcon](#roomforsortableicon)
 - [saveUserPreferences](#saveuserpreferences)
 - [saveUserPreferencesMethod](#saveuserpreferencesmethod)
@@ -114,6 +121,27 @@ To set multiple options:
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether jTable shows animations when creating, updating, or deleting a row.
+
+---
+
+### csvDelimiter
+- **Type**: string
+- **Default**: `;`
+- **Description**: the delimiter used for CSV exports
+
+---
+
+### csvExport
+- **Type**: Boolean
+- **Default**: `false`
+- **Description**: Indicates whether jTable should do provide CSV functionality. If the option csvExportButton is not provided, a button will be created on the toolbar. The text of that button can be changed by the localisation string csvExport. The CSV delimiter can be changed by the option csvDelimiter.
+
+---
+
+### csvExportButton
+- **Type**: jQuery object
+- **Default**: none
+- **Description**: A jQuery object that can be used instead of the automatically generated CSV export button on the toolbar. Using this you can set any element on the page to trigger the csv export. If not provided, a button will be created on the toolbar if the option csvExport is set to true.
 
 ---
 
@@ -305,6 +333,34 @@ $('#MyTableContainer').jtable('option', 'pageSize', 20);
 
 ---
 
+### printExtraStyles
+- **Type**: String
+- **Default**: none
+- **Description**: extra CSS (inline) to be added to the print dialog if you want to change the print layout
+
+---
+
+### printMode
+- **Type**: String
+- **Default**: `iframe`
+- **Description**: Which method should be used to open the print dialog. Possible values: `iframe` or `popup`
+
+---
+
+### printTable
+- **Type**: Boolean
+- **Default**: `false`
+- **Description**: Indicates whether jTable should do provide print Table functionality. If the option printTableButton is not provided, a button will be created on the toolbar. The text of that button can be changed by the localisation string printTable.
+
+---
+
+### printTableButton
+- **Type**: jQuery object
+- **Default**: none
+- **Description**: A jQuery object that can be used instead of the automatically generated print export button on the toolbar. Using this you can set any element on the page to trigger the print action. If not provided, a button will be created on the toolbar if the option printTable is set to true.
+
+---
+
 ### roomForSortableIcon
 - **Type**: Boolean
 - **Default**: `true`
@@ -410,6 +466,7 @@ Example:
 toolbar: {
     items: [{
         icon: '/images/excel.png',
+        emojiIcon: '', // optional emoji icon, can replace regular icon
         text: 'Export to Excel',
         click: function () {
             // Custom code...
@@ -417,7 +474,7 @@ toolbar: {
     }]
 }
 ```
-icon, text and click are optional. But you must define 'icon' or 'text', otherwise jTable can not show the toolbar item. In the click function, you can write your custom javascript codes.  
+icon, text and click are optional. But you must define 'icon', 'emojiIcon' and/or 'text', otherwise jTable can not show the toolbar item. In the click function, you can write your custom javascript codes.  
 
 You can also use some additional options for each toolbar item:  
 
