@@ -466,7 +466,6 @@ Example:
 toolbar: {
     items: [{
         icon: '/images/excel.png',
-        emojiIcon: '', // optional emoji icon, can replace regular icon
         text: 'Export to Excel',
         click: function () {
             // Custom code...
@@ -474,7 +473,7 @@ toolbar: {
     }]
 }
 ```
-icon, text and click are optional. But you must define 'icon', 'emojiIcon' and/or 'text', otherwise jTable can not show the toolbar item. In the click function, you can write your custom javascript codes.  
+icon, text and click are optional. But you must define 'icon' and/or 'text', otherwise jTable can not show the toolbar item. In the click function, you can write your custom javascript codes.  
 
 You can also use some additional options for each toolbar item:  
 
