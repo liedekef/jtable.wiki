@@ -92,7 +92,8 @@ To set multiple options:
 ### addRecordButton
 - **Type**: jQuery object
 - **Default**: Auto-generated link
-- **Description**: A jQuery object that can be used instead of the '+ add new record' link.
+- **Description**: A jQuery object that can be used instead of the '+ add new record' link. Using this you can set any element on the page to open the 'add new record' dialog. If not provided, a button will be created on the toolbar.
+- **Dependancy**: does nothing and generates nothing on the toolbar if the action [createAction](api_actions#createaction) is not defined.
 
 ---
 
