@@ -3,11 +3,11 @@
 - [addRecordButton](#addrecordbutton)
 - [ajaxSettings](#ajaxsettings)
 - [animationsEnabled](#animationsenabled)
+- [columnResizable](#columnresizable)
+- [columnSelectable](#columnselectable)
 - [csvDelimiter](#csvdelimiter)
 - [csvExport](#csvexport)
 - [csvExportButton](#csvexportbutton)
-- [columnResizable](#columnresizable)
-- [columnSelectable](#columnselectable)
 - [defaultDateFormat](#defaultdateformat)
 - [defaultSorting](#defaultsorting)
 - [deleteConfirmation](#deleteconfirmation)
@@ -453,13 +453,10 @@ Saving/restoring preferences are based on a hashed value that is generated using
 - **Default**:
   ```javascript
   toolbar: {
-      hoverAnimation: true,
-      hoverAnimationDuration: 60,
-      hoverAnimationEasing: undefined,
       items: []
   }
   ```
-- **Description**: Controls the jTable toolbar and its items. By default, only item in toolbar is 'Add new record' item (it's added by jTable if you define [createAction](api_actions#createaction)). Using this option, you can add custom items
+- **Description**: Controls the jTable toolbar and its items. By default, no items are on the toolbar. jTable adds the 'Add new record' item if you define [createAction](api_actions#createaction), the CSV export item (see [csvExport](#csvexport) and/or the print item (see [printTable](#printtable)). Using this option, you can add custom items
 
 Example:
 ```javascript
@@ -479,6 +476,8 @@ You can also use some additional options for each toolbar item:
 
 cssClass: Used to add custom css classes to toolbar item.  
 tooltip: Used to set a tool tip for this item. jTable sets HTML 'title' attribute.
+
+The items added via the toolbar option are added before any items added by jTable itself. 
 
 ---
 
