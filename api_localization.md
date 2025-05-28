@@ -48,6 +48,8 @@ messages: {
     ascending: 'Ascending',
     descending: 'Descending',
     sortingInfoNone: 'No sorting applied',
+    csvExport: 'CSV',
+    printTable: '🖨️  Print'
 }
 ```
 
@@ -57,26 +59,31 @@ Here’s an example of Turkish localization:
 
 ```javascript
 var turkishMessages = {
-    serverCommunicationError: 'Sunucu ile iletişim kurulurken bir hata oluştu.',
-    loadingMessage: 'Kayıtlar yükleniyor...',
-    noDataAvailable: 'Hiç kayıt bulunmamaktadır!',
-    addNewRecord: 'Yeni kayıt ekle',
-    editRecord: 'Kayıt düzenle',
-    areYouSure: 'Emin misiniz?',
-    deleteConfirmation: 'Bu kayıt silinecektir. Emin misiniz?',
-    save: 'Kaydet',
-    saving: 'Kaydediyor',
-    cancel: 'İptal',
-    deleteText: 'Sil',
-    deleting: 'Siliyor',
-    error: 'Hata',
-    close: 'Kapat',
-    cannotLoadOptionsFor: '{0} alanı için seçenekler yüklenemedi!',
-    pagingInfo: 'Gösterilen: {0}-{1}, Toplam: {2}',
-    pageSizeChangeLabel: 'Satır sayısı',
-    gotoPageLabel: 'Sayfaya git',
-    canNotDeletedRecords: '{1} kayıttan {0} adedi silinemedi!',
-    deleteProggress: '{1} kayıttan {0} adedi silindi, devam ediliyor...'
+        loadingMessage: 'Kayıtlar yükleniyor...',
+        noDataAvailable: 'Hiç kayıt bulunmamaktadır!',
+        addNewRecord: 'Yeni kayıt ekle',
+        editRecord: 'Kayıt düzenle',
+        areYouSure: 'Emin misiniz?',
+        deleteConfirmation: 'Bu kayıt silinecektir. Emin misiniz?',
+        save: 'Kaydet',
+        saving: 'Kaydediyor',
+        cancel: 'İptal',
+        deleteText: 'Sil',
+        deleting: 'Siliyor',
+        error: 'Hata',
+        close: 'Kapat',
+        cannotLoadOptionsFor: '{0} alanı için seçenekler yüklenemedi!',
+        pagingInfo: 'Gösterilen: {0}-{1}, Toplam: {2}',
+        canNotDeletedRecords: '{1} kayıttan {0} adedi silinemedi!',
+        deleteProgress: '{1} kayıttan {0} adedi silindi, devam ediliyor...',
+        pageSizeChangeLabel: 'Satır sayısı',
+        gotoPageLabel: 'Sayfaya git',
+        sortingInfoPrefix: 'Sıralama uygulandı: ',
+        ascending: 'Artan',
+        descending: 'Azalan',
+        sortingInfoNone: 'Sıralama uygulanmadı',
+        csvExport: 'CSV',
+        printTable: '🖨️  Print'
 };
 ```
 
