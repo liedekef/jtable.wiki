@@ -262,6 +262,7 @@ Phones: {
                         listAction: '/PagingPerson/PhoneList?PersonId=' + personData.record.PersonId,
                         deleteAction: '/PagingPerson/DeletePhone',
                         updateAction: '/PagingPerson/UpdatePhone',
+                        cloneAction: '/PagingPerson/ClonePhone',
                         createAction: '/PagingPerson/CreatePhone?PersonId=' + personData.record.PersonId
                     },
                     fields: {

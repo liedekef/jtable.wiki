@@ -114,6 +114,7 @@ To initialize a **jTable** instance, you can call the `jtable` method in the `re
 - [listAction](api_actions#listaction)
 - [createAction](api_actions#createaction)
 - [updateAction](api_actions#updateaction)
+- [cloneAction](api_actions#cloneaction)
 - [deleteAction](api_actions#deleteaction)
 
 ---

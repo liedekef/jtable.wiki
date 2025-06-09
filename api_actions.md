@@ -3,6 +3,7 @@
 - [listAction](#listaction)
 - [createAction](#createaction)
 - [updateAction](#updateaction)
+- [cloneAction](#cloneaction)
 - [deleteAction](#deleteaction)
 
 ---
@@ -14,6 +15,7 @@ An action defines how to communicate from the client to the server. There are fo
 1. **listAction**: Defines how to get the list of records.
 2. **createAction**: Defines how to submit a "create new record" form.
 3. **updateAction**: Defines how to submit an "edit record" form.
+3. **cloneAction**: Defines how to submit an "clone record" form.
 4. **deleteAction**: Defines how to delete a record.
 
 Actions must be defined in the `actions` list of jTable options:
@@ -179,6 +181,54 @@ updateAction: function (postData) {
     return $.Deferred(function ($dfd) {
         $.ajax({
             url: '/Demo/UpdatePerson',
+            type: 'POST',
+            dataType: 'json',
+            data: postData,
+            success: function (data) {
+                $dfd.resolve(data);
+            },
+            error: function () {
+                $dfd.reject();
+            }
+        });
+    });
+}
+```
+
+---
+
+## cloneAction
+
+- **Type**: URL string or function
+- **Default**: None
+
+### Setting a URL string as `cloneAction`
+
+If `cloneAction` is defined as a URL, jTable makes an AJAX **POST** request to this URL to clone a record. The URL must return a **JSON object**:
+
+```json
+{
+    "Result": "OK",
+    "Record": { "Name": "Dan Brown", "Age": 55, "RecordDate": "/Date(1320262185197)/" }
+}
+```
+
+- **Result**: Can be `"OK"` or `"ERROR"`.
+- **Record**: Optional. Overwrites fields in the cloned record.
+- **Message**: Error message if `Result` is `"ERROR"`.
+
+### Setting a Function as `cloneAction`
+
+You can define `cloneAction` as a function. The function can return:
+- The **data** itself.
+- A **promise** (using `jQuery.Deferred`) to return the data.
+
+Example:
+```javascript
+cloneAction: function (postData) {
+    return $.Deferred(function ($dfd) {
+        $.ajax({
+            url: '/Demo/ClonePerson',
             type: 'POST',
             dataType: 'json',
             data: postData,
