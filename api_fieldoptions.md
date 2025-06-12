@@ -12,6 +12,7 @@
 - [key](#key)
 - [list](#list)
 - [listClass](#listclass)
+- [listClassHeader](#listclassheader)
 - [options](#options)
 - [optionsSorting](#optionssorting)
 - [sorting](#sorting)
@@ -170,7 +171,14 @@ Name: {
 ## listClass
 - **Type**: String
 - **Default**: None
-- **Description**: Adds a CSS class to the table cell (`<td>`) for this field.
+- **Description**: Adds a CSS class to the table cell (`<td>`) for this field. Not applied to the header columns!
+
+---
+
+## listClassHeader
+- **Type**: String
+- **Default**: None
+- **Description**: Adds a CSS class to the table header cell (`<th>`) for this field.
 
 ---
 

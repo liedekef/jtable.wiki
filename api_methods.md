@@ -248,6 +248,7 @@ Phones: {
     sorting: false,
     edit: false,
     create: false,
+    listClassHeader: 'child-opener-image-column',
     listClass: 'child-opener-image-column',
     display: function (personData) {
         // Create an image that will be used to open the child table
