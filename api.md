@@ -100,6 +100,7 @@ To initialize a **jTable** instance, you can call the `jtable` method in the `re
 - [key](api_fieldoptions#key)
 - [list](api_fieldoptions#list)
 - [listClass](api_fieldoptions#listclass)
+- [listClassEntry](api_fieldoptions#listclassentry)
 - [listClassHeader](api_fieldoptions#listclassheader)
 - [options](api_fieldoptions#options)
 - [optionsSorting](api_fieldoptions#optionssorting)
