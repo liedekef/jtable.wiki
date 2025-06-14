@@ -16,6 +16,8 @@
 - [load](#load)
 - [openChildRow](#openchildrow)
 - [openChildTable](#openchildtable)
+- [recalcColumnWidths](#recalccolumnwidths)
+- [recalcColumnWidthsOnce](#recalccolumnwidthsonce)
 - [reload](#reload)
 - [resetSorting](#resetsorting)
 - [selectedRows](#selectedrows)
@@ -298,6 +300,29 @@ Phones: {
         return $img;
     }
 }
+```
+
+---
+
+## recalcColumnWidths
+
+Recalculate the column widths when a table becomes visible. Can be usefull in hidden tabs
+
+---
+
+## recalcColumnWidthsOnce
+
+Recalculate the column widths once when a table becomes visible. Can be usefull in hidden tabs but is only done the first time the table becomes visible. Example usage (as used in Events Made Easy wordpress plugin):
+
+```
+    if (target == "tab-mailings" ) {
+        // do this only when the tab is active, to avoid doing mail lookups if not needed
+        // Delay the trigger to ensure the tab content is fully rendered
+        setTimeout(function() {
+            jQuery('#MailingsTableContainer').jtable('recalcColumnWidthsOnce');
+            jQuery('#MailingsLoadRecordsButton').trigger('click'); // custom button that triggers load with extra filters set
+        }, 100); // Adjust the delay as necessary
+    }
 ```
 
 ---
