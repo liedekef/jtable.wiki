@@ -18,6 +18,7 @@
 - [jqueryuiTheme](#jqueryuitheme)
 - [listQueryParams](#listqueryparams)
 - [loadingAnimationDelay](#loadinganimationdelay)
+- [logLevel](#loglevel)
 - [messages](#messages)
 - [multiselect](#multiselect)
 - [multiSorting](#multisorting)
@@ -255,6 +256,17 @@ jQueryUI has a powerful theme system. You can create your own theme on [https://
 - **Type**: Integer
 - **Default**: `500`
 - **Description**: Delay (in milliseconds) before showing the 'loading...' animation.
+
+---
+
+### logLevel
+- **Type**: string or integer
+- **Default**: `error`
+- **Description**: limit jTable console messages to the mentioned level. Possible values:
+  - `'debug'`
+  - `'info'`
+  - `'warn'`
+  - `'error'`
 
 ---
 

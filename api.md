@@ -57,6 +57,7 @@ To initialize a **jTable** instance, you can call the `jtable` method in the `re
 - [gotoPageArea](api_general#gotopagearea)
 - [jqueryuiTheme](api_general#jqueryuitheme)
 - [loadingAnimationDelay](api_general#loadinganimationdelay)
+- [logLevel](api_general#loglevel)
 - [messages](api_general#messages)
 - [multiselect](api_general#multiselect)
 - [multiSorting](api_general#multisorting)
