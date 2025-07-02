@@ -133,6 +133,7 @@ Name: {
 ```
 
 - `data.formType`: Can be `'create'` or `'edit'`.
+- `data.form`: Reference to the parent form element.
 - `data.record`: The editing record (for `'edit'` forms).
 - `data.value`: The current value of the field.
 

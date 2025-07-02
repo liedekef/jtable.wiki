@@ -261,7 +261,7 @@ jQueryUI has a powerful theme system. You can create your own theme on [https://
 
 ### logLevel
 - **Type**: string or integer
-- **Default**: `error`
+- **Default**: `warning`
 - **Description**: limit jTable console messages to the mentioned level. Possible values:
   - `'debug'`
   - `'info'`
