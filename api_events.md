@@ -111,7 +111,7 @@ This event is raised when a user successfully updates a record.
 
 ## rowInserted
 
-This event is raised when a row is inserted into the table.
+This event is raised when a row is inserted into the table. A new row can be inserted either when the user added a new record or records are loaded from the server. When records are loaded from the server, the rowInserted event is called for each row. So, you can modify the row or do whatever you need.
 
 ### Parameters:
 - **data.row**: The inserted row.
@@ -122,7 +122,7 @@ This event is raised when a row is inserted into the table.
 
 ## rowsRemoved
 
-This event is raised when rows are removed from the table.
+This event is raised when rows are removed from the table (actual record deletion from the server) or during re-loading records from the server (all rows cleared but not deleted from the server).
 
 ### Parameters:
 - **data.rows**: The removed rows as a jQuery selection.
