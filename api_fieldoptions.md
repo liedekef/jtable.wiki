@@ -91,6 +91,8 @@ A field can depend on multiple fields. Use a comma-separated string or an array:
 - `dependsOn: 'ContinentalId,CountryId'`
 - `dependsOn: ['ContinentalId', 'CountryId']`
 
+The `dependsOn` option works in tandem with dependedValues, as shown in the example above.
+
 ---
 
 ## display
@@ -215,6 +217,14 @@ PhoneType: {
     ]
 }
 ```
+or, if the values and displayed texts are identical:
+```javascript
+PhoneType: {
+    title: 'Phone type',
+    options: ['1','2','3','4']
+}
+```
+
 
 ### Defining a URL
 ```javascript
@@ -223,8 +233,7 @@ PhoneType: {
     options: '/Demo/GetPhoneTypes.php'
 }
 ```
-
-Server response:
+In this case an ajax request is made to the mentioned url. The server response should obey the following layout:
 ```json
 {
     "Result": "OK",
@@ -249,9 +258,18 @@ PhoneType: {
 }
 ```
 
+For optimization, jTable caches all option lists based on the URL and serves options from local cache if you use the exactly same URL. You can clear the cache if you call data.clearCache() method in your function.
+
+IMPORTANT: jTable also uses this function to show the related field in the table for each shown record. This is because your record contains Value of the field, not DisplayText and jTable needs to show display text (instead of value) in the table. So, when data.source=='list', returning different URLs causes more than one download to list records in the table. This may be a major performance problem. So, as shown the sample above, return URL of all options while listing (data.source=='list') and return filtered options in edit/create forms (if you need).
+
+You may want to return the data from server with an AJAX request. In this situation, you should get the data from server synhronously since you should return the options from the function. See demo and jQuery async option.
+
+All possible options:
 - `data.source`: Can be `'list'`, `'create'`, or `'edit'`.
 - `data.record`: The related record.
 - `data.dependedValues`: Values of depended fields (if [`dependsOn`](#dependson) is used).
+- `data.clearCache()`: This method is used to clear the cache for the currently returning URL. So, you can ensure that your options will be re-downloaded.
+- `data.form`: This field is used to get a reference to the create/edit form (as jQuery selection). It's valid if data.source is 'create' or 'edit'.
 
 ---
 
@@ -312,7 +330,7 @@ PhoneType: {
   - `'fixed'`: Always visible (cannot be hidden by the user).
   - `'visible'`: Visible by default (can be hidden by the user).
   - `'hidden'`: Hidden by default (can be shown by the user).
-  - `'separator'`: indicates this column is only used as a separator title in the sorting menu
+  - `'separator'`: indicates this column is only used as a separator title in the column visibility menu (when right-clicking on the column headers)
 
 ---
 
