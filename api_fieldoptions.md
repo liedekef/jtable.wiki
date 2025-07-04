@@ -294,9 +294,13 @@ PhoneType: {
   - `'password'`: Shows a password input.
   - `'textarea'`: Shows a textarea.
   - `'date'`: Shows a date picker. If jquery datepicker extension is not installed/loaded, a html5 datepicker is used.
+              If a field is type date and jquery datepicker is installed, you can also set the field option `displayFormat`: Format of date. See [jQueryUI datepicker formats](http://docs.jquery.com/UI/Datepicker/formatDate)
   - `'radiobutton'`: Shows a radio button list.
-  - `'checkbox'`: Shows a checkbox.
-  - `'hidden'`: Hides the field in the table.
+  - `'checkbox'`: Shows a checkbox. If a field is checkbox, you can define additional field options:
+    - `'values'`: Values for checked/unchecked states. Example: { '0' : 'Passive', '1' : 'Active' }. First value is for unchecked state, second value is for checked state.
+    - `'formText'`: By default, a checkbox's text changes when user changes the state of the checkbox. If you want to fix the text, you can set the formText option for this field (string).
+    - `'setOnTextClick'`: By default, when the user clicks the checkbox's text, the state of the checkbox changes. If you do not want that, you can set setOnTextClick to false.
+  - `'hidden'`: Hides the field in the table. You may want to use the option `defaultValue` with hidden types, so the given default value is automatically set as value for the hidden field when the form is created.
   - `'range','week','datetime-local',...`: any valid html5 input-type
 
 ---
