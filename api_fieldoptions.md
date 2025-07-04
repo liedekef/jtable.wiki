@@ -161,7 +161,7 @@ Name: {
 - **Description**: Indicates whether this field is the **primary key** of the record. Every record must have one key field.
 
 - If `key` is `true`, [`create`](#create) and [`edit`](#edit) default to `false`.
-- If the key field is not editable, a hidden input is generated for it.
+- n the edit/create modals: if the key field is not editable, a hidden input is generated for it. If the key field is editable (by setting the **edit** option to true), the key's original value (the value before update) is posted to the server as **jtRecordKey**.
 
 ---
 
