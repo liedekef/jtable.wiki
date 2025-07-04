@@ -8,6 +8,8 @@
 - [deleteRows](#deleterows)
 - [deselectRows](#deselectrows)
 - [destroy](#destroy)
+- [editRecordByKey](#editrecordbykey)
+- [editRecordViaAjax](#editrecordviaajax)
 - [getChildRow](#getchildrow)
 - [getRowByKey](#getrowbykey)
 - [getSortingInfo](#getsortinginfo)
@@ -150,6 +152,63 @@ deleteRows(rows)
 ## destroy
 
 Completely removes the table from its container.
+
+---
+
+## editRecordByKey
+
+Forces the edit dialog of a record to open
+
+### Syntax:
+editRecordByKey(keyfieldValue)
+
+### Example
+```
+    // to force the editDialog to open
+    const hash = window.location.hash;
+    const match = hash.match(/edit=(\d+)/);
+    const idToEdit = match[1];
+    $('#MyTableContainer').jtable('editRecordByKey', idToEdit);
+```
+This example allows to link from other HTML pages to the page containing this JS with something like mypage.html#edit=123 
+This will then open the MyTableContainer jTable edit dialog for row with key valye 123 (if the row is present, can be a problem if paging is on, but see `editRecordViaAjax`)
+
+---
+
+## editRecordViaAjax
+
+Forces the edit dialog of a record to open
+
+### Syntax:
+editRecordViaAjax(keyfieldValue, myAjaxUrl);
+
+### Example
+```
+    // to force the editDialog to open
+    const hash = window.location.hash;
+    const match = hash.match(/edit=(\d+)/);
+    const idToEdit = match[1];
+    $('#MyTableContainer').jtable('editRecordViaAjax', idToEdit, myAjaxUrl);
+```
+The myAjaxUrl call will get the name and value of the key-field passed along and should respond with something like:
+```
+//Return result to jTable
+$jTableResult = [
+    'Result' => "OK",
+    'Record' => $row
+];
+print json_encode($jTableResult);
+```
+Resulting json is then something like:
+```json
+{
+    "Result": "OK",
+    "Record": { "PersonId": 5, "Name": "Dan Brown", "Age": 55, "RecordDate": "/Date(1320262185197)/" }
+}
+```
+
+This example allows to link from other HTML pages to the page containing this JS with something like mypage.html#edit=123 
+This will then open the MyTableContainer jTable edit dialog for row with key valye 123 (row content loaded via ajax request)
 
 ---
 

@@ -119,7 +119,7 @@ If `createAction` is defined as a URL, jTable makes an AJAX **POST** request to 
 
 - **Result**: Can be `"OK"` or `"ERROR"`.
 - **Record**: The newly created record (required if `Result` is `"OK"`).
-- **Message**: Error message if `Result` is `"ERROR"`.
+- **Message**: Error message if `Result` is `"ERROR"` (required in the ERROR case, otherwise a "communication error" will be shown).
 
 ### Setting a Function as `createAction`
 

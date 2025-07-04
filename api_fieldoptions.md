@@ -8,12 +8,14 @@
 - [display](#display)
 - [input](#input)
 - [inputClass](#inputclass)
+- [inputEscapeHTML](#inputescapehtml)
 - [inputTitle](#inputtitle)
 - [key](#key)
 - [list](#list)
 - [listClass](#listclass)
 - [listClassEntry](#listclassentry)
 - [listClassHeader](#listclassheader)
+- [listEscapeHTML](#listescapehtml)
 - [options](#options)
 - [optionsSorting](#optionssorting)
 - [sorting](#sorting)
@@ -141,10 +143,26 @@ Name: {
 
 ---
 
+## inputAttributes
+- **Type**: String
+- **Default**: None
+- **Description**: Adds html attributes to the input element for this field in create/edit forms.
+  jTable does form validation (as a regular form) before submit, so if you set this to e.g. "required", the required attribute will be set to the input field.
+
+---
+
 ## inputClass
 - **Type**: String
 - **Default**: None
-- **Description**: Adds a CSS class to the input element for this field in create/edit forms.
+- **Description**: Adds one or more CSS classes to the input element for this field in create/edit forms.
+
+---
+
+## inputEscapeHTML
+
+- **Type**: Boolean
+- **Default**: False
+- **Description**: if set to true, the value of the input field will be escaped before showing it. Only usefull for edit-actions.
 
 ---
 
@@ -190,6 +208,14 @@ Name: {
 - **Type**: String
 - **Default**: None
 - **Description**: Adds a CSS class to the table header cell (`<th>`) for this field.
+
+---
+
+## listEscapeHTML
+
+- **Type**: Boolean
+- **Default**: False
+- **Description**: if set to true, the value of the field will be escaped before showing it in the table. Might be usefull for e.g. text and textarea fields.
 
 ---
 
