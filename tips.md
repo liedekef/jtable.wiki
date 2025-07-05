@@ -1,5 +1,20 @@
 # jTable tips
 
+## Check if jtable is initialized
+```js
+if ($('#MyTable').data('jtable')) {
+    console.log('jTable is initialized!');
+} else {
+    console.log('jTable is NOT initialized.');
+}
+```
+So, it is easy to call an instance and do things:
+
+```js
+let jtInstance = $('#MyTable').data('jtable');
+jtInstance.editRecordByKey(42);
+```
+
 ## CSS: force columns
 An example to use 2 columns for the create/edit dialogs:
 ```css

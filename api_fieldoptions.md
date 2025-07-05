@@ -310,6 +310,13 @@ All possible options:
 
 ---
 
+## placeholder
+- **Type**: text
+- **Default**:i None
+- **Description**: Allows an extra placeholder in the input field. If the type is checkbox/radiobox, the text will be shown underneath it
+
+---
+
 ## sorting
 - **Type**: Boolean
 - **Default**: `true`
