@@ -7,6 +7,7 @@
 - [dependsOn](#dependson)
 - [display](#display)
 - [input](#input)
+- [inputAttributes](#inputattributes)
 - [inputClass](#inputclass)
 - [inputEscapeHTML](#inputescapehtml)
 - [inputTitle](#inputtitle)
@@ -138,6 +139,7 @@ Name: {
 
 - `data.formType`: Can be `'create'` or `'edit'`.
 - `data.form`: Reference to the parent form element.
+- `data.inputField`: The original input field.
 - `data.record`: The editing record (for `'edit'` forms).
 - `data.value`: The current value of the field.
 
