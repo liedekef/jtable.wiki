@@ -6,6 +6,7 @@
 - [defaultValue](#defaultvalue)
 - [dependsOn](#dependson)
 - [display](#display)
+- [explain](#explain)
 - [input](#input)
 - [inputAttributes](#inputattributes)
 - [inputClass](#inputclass)
@@ -115,6 +116,13 @@ TestColumn: {
 
 - `data.record`: Contains the record of the row.
 - Use this for calculated columns, child tables, etc.
+
+---
+
+## explain
+- **Type**: String
+- **Default**: None
+- **Description**: Allows you to create an extra explanation for an input field (in the create/edit forms) jut below the input field.
 
 ---
 

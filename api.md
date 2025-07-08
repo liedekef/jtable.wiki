@@ -95,6 +95,7 @@ To initialize a **jTable** instance, you can call the `jtable` method in the `re
 - [defaultValue](api_fieldoptions#defaultvalue)
 - [dependsOn](api_fieldoptions#dependson)
 - [display](api_fieldoptions#display)
+- [explain](api_fieldoptions#explain)
 - [input](api_fieldoptions#input)
 - [inputAttributes](api_fieldoptions#inputattributes)
 - [inputClass](api_fieldoptions#inputclass)
