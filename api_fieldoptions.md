@@ -159,6 +159,13 @@ Name: {
 - **Description**: Adds html attributes to the input element for this field in create/edit forms.
   jTable does form validation (as a regular form) before submit, so if you set this to e.g. "required", the required attribute will be set to the input field.
 
+```javascript
+MyTextField: {
+    title: 'My phone is required',
+    inputAttributes: "size='60' required"
+}
+```
+
 ---
 
 ## inputClass
@@ -189,7 +196,7 @@ Name: {
 - **Description**: Indicates whether this field is the **primary key** of the record. Every record must have one key field.
 
 - If `key` is `true`, [`create`](#create) and [`edit`](#edit) default to `false`.
-- n the edit/create modals: if the key field is not editable, a hidden input is generated for it. If the key field is editable (by setting the **edit** option to true), the key's original value (the value before update) is posted to the server as **jtRecordKey**.
+- In the edit/create modals: if the key field is not editable, a hidden input is generated for it. If the key field is editable (by setting the **edit** option to true), the key's original value (the value before update) is posted to the server as **jtRecordKey**.
 
 ---
 
@@ -260,7 +267,6 @@ PhoneType: {
     options: ['1','2','3','4']
 }
 ```
-
 
 ### Defining a URL
 ```javascript
@@ -363,6 +369,15 @@ All possible options:
     - `'setOnTextClick'`: By default, when the user clicks the checkbox's text, the state of the checkbox changes. If you do not want that, you can set setOnTextClick to false.
   - `'hidden'`: Hides the field in the table. You may want to use the option `defaultValue` with hidden types, so the given default value is automatically set as value for the hidden field when the form is created.
   - `'range','week','datetime-local',...`: any valid html5 input-type
+  - `'datalist'`: this also needs the `'options'` for its values
+```javascript
+mydatalist: {
+    title: 'My Datalist input',
+    type: 'datalist', 
+    options: ['Option 1', 'Option 2', 'Option 3"]
+}
+```
+
 
 ---
 
