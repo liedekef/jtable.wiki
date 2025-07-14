@@ -370,8 +370,8 @@ All possible options:
 - **Description**: The data type for this field. Possible values:
   - `'password'`: Shows a password input.
   - `'textarea'`: Shows a textarea.
-  - `'date'`: Shows a date picker. If jquery datepicker extension is not installed/loaded, a html5 datepicker is used.
-              If a field is type date and jquery datepicker is installed, you can also set the field option `displayFormat`: Format of date. See [jQueryUI datepicker formats](http://docs.jquery.com/UI/Datepicker/formatDate)
+  - `'date'`: Shows a date picker. If jquery datepicker or fdatepicker extension is not installed/loaded, a html5 datepicker is used.
+              If a field is type date and jquery datepicker or fdatepicker is installed, you can also set the field option `displayFormat`: Format of date. See [jQueryUI datepicker formats](http://docs.jquery.com/UI/Datepicker/formatDate)
   - `'radiobutton'`: Shows a radio button list.
   - `'checkbox'`: Shows a checkbox. If a field is checkbox, you can define additional field options:
     - `'values'`: Values for checked/unchecked states. Example: { '0' : 'Passive', '1' : 'Active' }. First value is for unchecked state, second value is for checked state.
