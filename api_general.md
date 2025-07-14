@@ -163,7 +163,16 @@ To set multiple options:
 ### defaultDateFormat
 - **Type**: String
 - **Default**: `'yy-mm-dd'`
-- **Description**: Default format of a date field. See [jQueryUI datepicker formats](http://docs.jquery.com/UI/Datepicker/formatDate).
+- **Description**: Default format of a date field. See the format of the detected datepicker (jQueryUI datepicker or fdatepicker).
+
+---
+
+### defaultDateLocale
+- **Type**: String
+- **Default**: None, 
+- **Description**: Default locale used to display values for fields of type 'date' in case no specific datepicker is used. Example: `'nl-BE'` or `'en-US'`.
+  Default is empty, meaning your browser locale is used (the same format as the input datepicker then).
+  Ignored if jQueryUI datepicker or fdatepicker is detected, then `'defaultDateFormat'` is used.
 
 ---
 
@@ -193,7 +202,6 @@ If a function, the function argument ("data" in the example above) has some prop
 * cancelMessage: If you cancelled delete process, you can show a message to user that explains cancellation reason. If you don't want to show any message, just don't set it.
 * deleteConfirm: A boolean value indicates whether to show a delete confirmation message or not (default value is true).
 * deleteConfirmMessage: If confirmation enabled, you can set a custom confirmation message.
-
 
 ---
 

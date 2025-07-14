@@ -6,6 +6,7 @@
 - [defaultValue](#defaultvalue)
 - [dependsOn](#dependson)
 - [display](#display)
+- [displayDateLocale](displaydatelocale)
 - [explain](#explain)
 - [input](#input)
 - [inputAttributes](#inputattributes)
@@ -116,6 +117,15 @@ TestColumn: {
 
 - `data.record`: Contains the record of the row.
 - Use this for calculated columns, child tables, etc.
+
+---
+
+## displayDateLocale
+- **Type**: String
+- **Default**: None,
+- **Description**: per-field override of the generic option `'defaultDateLocale`'. Defines the locale used to display values for a field of type 'date' in case no specific datepicker is used. Example: `'nl-BE'` or `'en-US'`.
+  Default is empty, meaning your browser locale is used (the same format as the input datepicker then).
+  Ignored if jQueryUI datepicker or fdatepicker is detected, then `'defaultDateFormat'` is used.
 
 ---
 
