@@ -85,6 +85,8 @@ To initialize a **jTable** instance, you can call the `jtable` method in the `re
 - [tableId](api_general#tableid)
 - [title](api_general#title)
 - [toolbar](api_general#toolbar)
+- [toolbarreset](api_general#toolbarreset)
+- [toolbarsearch](api_general#toolbarsearch)
 - [unAuthorizedRequestRedirectUrl](api_general#unauthorizedrequestredirecturl)
 
 ---
@@ -112,6 +114,7 @@ To initialize a **jTable** instance, you can call the `jtable` method in the `re
 - [options](api_fieldoptions#options)
 - [optionsSorting](api_fieldoptions#optionssorting)
 - [placeholder](api_fieldoptions#placeholder)
+- [searchable](api_fieldoptions#searchable)
 - [sorting](api_fieldoptions#sorting)
 - [title](api_fieldoptions#title)
 - [type](api_fieldoptions#type)

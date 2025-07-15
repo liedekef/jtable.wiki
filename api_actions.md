@@ -119,7 +119,7 @@ If `createAction` is defined as a URL, jTable makes an AJAX **POST** request to 
 
 - **Result**: Can be `"OK"` or `"ERROR"`.
 - **Record**: The newly created record (required if `Result` is `"OK"`).
-- **Message**: Error message if `Result` is `"ERROR"` (required in the ERROR case, otherwise a "communication error" will be shown).
+- **Message**: Error message if `Result` is `"ERROR"` (required in the ERROR case, otherwise a "communication error" will be shown). If this property is present if `Result` is `"OK"`, then an info-dialog will show with this message after the record has been inserted (only if the insert is done via the add-record button the toolbar).
 
 ### Setting a Function as `createAction`
 
@@ -167,7 +167,7 @@ If `updateAction` is defined as a URL, jTable makes an AJAX **POST** request to 
 
 - **Result**: Can be `"OK"` or `"ERROR"`.
 - **Record**: Optional. Overwrites fields in the updated record.
-- **Message**: Error message if `Result` is `"ERROR"`.
+- **Message**: Error message if `Result` is `"ERROR"` (required in the ERROR case, otherwise a "communication error" will be shown). If this property is present if `Result` is `"OK"`, then an info-dialog will show with this message after the record has been updated (only if the updated is done via the updated-button in the table).
 
 ### Setting a Function as `updateAction`
 
@@ -215,7 +215,7 @@ If `cloneAction` is defined as a URL, jTable makes an AJAX **POST** request to t
 
 - **Result**: Can be `"OK"` or `"ERROR"`.
 - **Record**: Optional. Overwrites fields in the cloned record.
-- **Message**: Error message if `Result` is `"ERROR"`.
+- **Message**: Error message if `Result` is `"ERROR"` (required in the ERROR case, otherwise a "communication error" will be shown). If this property is present if `Result` is `"OK"`, then an info-dialog will show with this message after the record has been cloned (only if the clone is done via the clone-button in the table).
 
 ### Setting a Function as `cloneAction`
 
@@ -261,7 +261,7 @@ If `deleteAction` is defined as a URL, jTable makes an AJAX **POST** request to 
 ```
 
 - **Result**: Can be `"OK"` or `"ERROR"`.
-- **Message**: Error message if `Result` is `"ERROR"`.
+- **Message**: Error message if `Result` is `"ERROR"` (required in the ERROR case, otherwise a "communication error" will be shown). If this property is present if `Result` is `"OK"`, then an info-dialog will show with this message after the record has been deleted (only if the deleted is done via the delete-button in the table).
 
 ### Setting a Function as `deleteAction`
 

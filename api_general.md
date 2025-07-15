@@ -45,6 +45,8 @@
 - [tableId](#tableid)
 - [title](#title)
 - [toolbar](#toolbar)
+- [toolbarreset](#toolbarreset)
+- [toolbarsearch](#toolbarsearch)
 - [unAuthorizedRequestRedirectUrl](#unauthorizedrequestredirecturl)
 
 ---
@@ -498,6 +500,44 @@ cssClass: Used to add custom css classes to toolbar item.
 tooltip: Used to set a tool tip for this item. jTable sets HTML 'title' attribute.
 
 The items added via the toolbar option are added before any items added by jTable itself. 
+
+---
+
+### toolbarreset
+- **Type**: Boolean
+- **Default**: `false`
+- **Description**: Indicates whether the toolbar should show the seach reset button. If '`toolbarsearch`' is not set, this setting is ognored
+
+---
+
+### toolbarsearch
+- **Type**: Boolean
+- **Default**: `false`
+- **Description**: Indicates whether the toolbar should show a seach form per field. This can be overriden per field via the '`searchable`' option
+
+This passes the params 'q' and 'opt' to the listAction url. A simple example in php on how to use these:
+```php
+    global $pdo;
+
+    $q = $_POST['q'] ?? [];
+    $opt = $_POST['opt'] ?? [];
+    $where = '';
+    $params = [];
+
+    // Validate and process search parameters
+    if (!empty($q) && is_array($q) && is_array($opt) && count($q) === count($opt)) {
+        foreach ($opt as $i => $field) {
+            $where_array[] = "`" . str_replace("`", "``", $field) . "` LIKE ?";
+            $params[] = '%' . addcslashes($q[$i], '%\\') . '%';
+        }
+    }
+
+    if (!empty($where_array)) {
+            $where = ' WHERE ' . implode(' AND ', $where_array);
+    }
+    ....
+    $stmt->execute([$params]);
+```
 
 ---
 

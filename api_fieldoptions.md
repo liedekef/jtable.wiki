@@ -21,6 +21,7 @@
 - [listEscapeHTML](#listescapehtml)
 - [options](#options)
 - [optionsSorting](#optionssorting)
+- [searchable](#searchable)
 - [sorting](#sorting)
 - [title](#title)
 - [tooltip](#tooltip)
@@ -259,7 +260,7 @@ PhoneType: {
 }
 ```
 
-### Defining an Array
+### Defining an Array (the most flexible)
 ```javascript
 PhoneType: {
     title: 'Phone type',
@@ -278,6 +279,19 @@ PhoneType: {
 }
 ```
 
+### Defining an Array with optional extra data-attributes:
+```javascript
+PhoneType: {
+    title: 'Phone type',
+    options: [
+        { Value: '1', DisplayText: 'Home phone', Data: {'extra_attr1': 'value1', 'extra_attr2': 'value2' } },
+        { Value: '2', DisplayText: 'Office phone' },
+        { Value: '3', DisplayText: 'Cell phone' }
+    ]
+}
+```
+These data-values will be added as data-attributes to the select/radiobox items.
+
 ### Defining a URL
 ```javascript
 PhoneType: {
@@ -285,16 +299,38 @@ PhoneType: {
     options: '/Demo/GetPhoneTypes.php'
 }
 ```
-In this case an ajax request is made to the mentioned url. The server response should obey the following layout:
+In this case an ajax request is made to the mentioned url. The server response should obey the following layout (with optional extra data-values):
 ```json
 {
     "Result": "OK",
     "Options": [
         { "DisplayText": "Home phone", "Value": "1" },
         { "DisplayText": "Office phone", "Value": "2" },
-        { "DisplayText": "Cell phone", "Value": "3" }
+        { "DisplayText": "Cell phone", "Value": "3", "Data": {"extra_attr1": "value1", "extra_attr2": "value2" } }
     ]
 }
+```
+A php example to create this:
+```php
+    $stmt = $pdo->prepare($sql);
+    $stmt->execute($params);
+    $rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
+    $enhancedRows = array_map(function($row) {
+        return [
+            'Value' => $row['Value'],
+            'DisplayText' => $row['DisplayText'],
+            'Data' => [
+                'extra_attr1' => $row['extra_attr1'],
+                'extra_attr2' => $row['extra_attr2']
+            ]
+        ];
+    }, $rows);
+
+    header('Content-Type: application/json');
+    echo json_encode([
+        'Result' => 'OK',
+        'Options' => $enhancedRows
+    ]);
 ```
 
 ### Defining a Function
@@ -338,8 +374,15 @@ All possible options:
 
 ## placeholder
 - **Type**: text
-- **Default**:i None
+- **Default**: None
 - **Description**: Allows an extra placeholder in the input field. If the type is checkbox/radiobox, the text will be shown underneath it
+
+---
+
+## searchable
+- **Type**: Boolean
+- **Default**: `True`
+- **Description**: Indicates whether this column shows a search form in the toolbar if `'toolbarsearch'` is set.
 
 ---
 
