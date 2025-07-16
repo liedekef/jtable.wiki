@@ -1,5 +1,5 @@
 [Cascade dropdown example](examples/cascadedropdown.js)  
-[Filtering example html](filtering.html) and [Filtering example html](examples/filtering.js)  
+[Filtering example html](examples/filtering.html) and [Filtering example html](examples/filtering.js)  
 [Using functions as actions](examples/functions_actions.js)  
 [Localization example](examples/localization.js)  
 [Master-child table](examples/master_child.js)  
