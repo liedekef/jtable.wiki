@@ -158,9 +158,34 @@ Name: {
 
 - `data.formType`: Can be `'create'` or `'edit'`.
 - `data.form`: Reference to the parent form element.
-- `data.inputField`: The original input field.
+- `data.inputField`: The original input field (jQuery object).
 - `data.record`: The editing record (for `'edit'` forms).
 - `data.value`: The current value of the field.
+
+The `data.inputField` can come in handy if you just want to prepend something to the input field but don't want to code the field itself again. As an example, here is a field called "files" that in the list (display) shows a list of uploaded files and in the create/edit shows this list before the files-input field:
+```php
+    files: {
+                title: 'Files',
+                type: 'file',
+                inputAttributes: "multiple",
+                searchable: false,
+                sorting: false,
+                display: function (data) {
+                    if (data.record && data.record['files']) {
+                        return data.record['files'];
+                    }
+                },
+                input: function (data) {
+                    if (data.record && data.record['files']) {
+                        let val = data.record['files'];
+                        val += data.inputField.html();
+                        return val;
+                    } else {
+                        return data.inputField;
+                    }
+                }
+            }
+```
 
 ---
 
