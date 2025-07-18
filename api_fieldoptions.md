@@ -163,7 +163,7 @@ Name: {
 - `data.value`: The current value of the field.
 
 The `data.inputField` can come in handy if you just want to prepend something to the input field but don't want to code the field itself again. As an example, here is a field called "files" that in the list (display) shows a list of uploaded files and in the create/edit shows this list before the files-input field:
-```php
+```jQuery
     files: {
                 title: 'Files',
                 type: 'file',
@@ -185,6 +185,20 @@ The `data.inputField` can come in handy if you just want to prepend something to
                     }
                 }
             }
+```
+Another example, more jQuery-like, that adds the input field original value above the input itself.
+
+```jQuery
+    description: {
+        title: 'Description',
+        type: 'textarea',
+        list: false,
+        input: function (data) {
+            return $("<div>")
+                .append($("<span>").html(data.record['description']))
+                .append(data.inputField);
+        }
+    },
 ```
 
 ---
@@ -265,7 +279,6 @@ MyTextField: {
 ---
 
 ## listEscapeHTML
-
 - **Type**: Boolean
 - **Default**: False
 - **Description**: if set to true, the value of the field will be escaped before showing it in the table. Might be usefull for e.g. text and textarea fields.
