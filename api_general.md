@@ -173,9 +173,10 @@ To set multiple options:
 ### defaultDateLocale
 - **Type**: String
 - **Default**: None, 
-- **Description**: Default locale used to display values for fields of type 'date' in case no specific datepicker is detected. Example: `'nl-BE'` or `'en-US'`.
+- **Description**: Default locale used to display values for fields of type 'date' in case no specific datepicker is detected, or to translate date strings in case of flatpickr. Example: `'nl-BE'` or `'en-US'`.
   Default is empty, meaning your browser locale is used (the same format as the input datepicker then).
   Ignored if jQueryUI datepicker or fdatepicker is detected, then `'defaultDateFormat'` is used.
+  For flatpickr, this is used to translate date strings, not formatting.
 
 ---
 

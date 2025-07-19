@@ -124,9 +124,10 @@ TestColumn: {
 ## displayDateLocale
 - **Type**: String
 - **Default**: None,
-- **Description**: per-field override of the generic option `'defaultDateLocale`'. Defines the locale used to display values for a field of type 'date' in case no specific datepicker is used. Example: `'nl-BE'` or `'en-US'`.
+- **Description**: per-field override of the generic option `'defaultDateLocale`'. Defines the locale used to display values for a field of type 'date' in case no specific datepicker is used or to translate date strings in case of flatpickr. Example: `'nl-BE'` or `'en-US'`.
   Default is empty, meaning your browser locale is used (the same format as the input datepicker then).
   Ignored if jQueryUI datepicker or fdatepicker is detected, then `'defaultDateFormat'` is used.
+  For flatpickr, this is used to translate date strings, not formatting.
 
 ---
 
