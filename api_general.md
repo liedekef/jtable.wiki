@@ -9,6 +9,7 @@
 - [csvExport](#csvexport)
 - [csvExportButton](#csvexportbutton)
 - [defaultDateFormat](#defaultdateformat)
+- [defaultDateLocale](#defaultdatelocale)
 - [defaultSorting](#defaultsorting)
 - [deleteConfirmation](#deleteconfirmation)
 - [dialogShowEffect](#dialogshoweffect)
@@ -165,14 +166,14 @@ To set multiple options:
 ### defaultDateFormat
 - **Type**: String
 - **Default**: `'yy-mm-dd'`
-- **Description**: Default format of a date field. See the format of the detected datepicker (jQueryUI datepicker or fdatepicker).
+- **Description**: Default format of a date field if a datepicker is detected (jQueryUI datepicker or fdatepicker) is present. See the format of the detected datepicker (jQueryUI datepicker or fdatepicker). If no datepicker is detected, this value is ignored, but see `'defaultDateLocale`'
 
 ---
 
 ### defaultDateLocale
 - **Type**: String
 - **Default**: None, 
-- **Description**: Default locale used to display values for fields of type 'date' in case no specific datepicker is used. Example: `'nl-BE'` or `'en-US'`.
+- **Description**: Default locale used to display values for fields of type 'date' in case no specific datepicker is detected. Example: `'nl-BE'` or `'en-US'`.
   Default is empty, meaning your browser locale is used (the same format as the input datepicker then).
   Ignored if jQueryUI datepicker or fdatepicker is detected, then `'defaultDateFormat'` is used.
 
