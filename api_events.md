@@ -15,6 +15,7 @@
 - [rowsRemoved](#rowsremoved)
 - [rowUpdated](#rowupdated)
 - [selectionChanged](#selectionchanged)
+- [toolbarsearch](#toolbarsearch)
 
 ---
 
@@ -146,3 +147,12 @@ This event is raised when the selected rows on the table change.
 
 ### Behavior:
 - Use the `selectedRows` method to get the selected rows.
+
+---
+
+## toolbarsearch
+
+This event is raised when the toolbar has done a search on the table
+
+### Behavior:
+- The same variables are passed as for the generic option [`toolbarsearch`](api_general#toolbarsearch) ({ 'q[]': queries, 'opt[]': searchOptions }).

@@ -44,6 +44,7 @@
 - [sorting](#sorting)
 - [sortingInfoSelector](#sortinginfoselector)
 - [tableId](#tableid)
+- [tableReset](#tablereset)
 - [title](#title)
 - [toolbar](#toolbar)
 - [toolbarreset](#toolbarreset)
@@ -166,17 +167,16 @@ To set multiple options:
 ### defaultDateFormat
 - **Type**: String
 - **Default**: `'yy-mm-dd'`
-- **Description**: Default format of a date field if a datepicker is detected (jQueryUI datepicker or fdatepicker) is present. See the format of the detected datepicker (jQueryUI datepicker or fdatepicker). If no datepicker is detected, this value is ignored, but see `'defaultDateLocale`'
+- **Description**: Default format of a date field if a datepicker is detected (fdatepicker, flatpickr, jQueryUI datepicker) is present. See the format of the accordingly detected datepicker. If no datepicker is detected, this value is ignored, but see `'defaultDateLocale`'
 
 ---
 
 ### defaultDateLocale
 - **Type**: String
 - **Default**: None, 
-- **Description**: Default locale used to display values for fields of type 'date' in case no specific datepicker is detected, or to translate date strings in case of flatpickr. Example: `'nl-BE'` or `'en-US'`.
-  Default is empty, meaning your browser locale is used (the same format as the input datepicker then).
-  Ignored if jQueryUI datepicker or fdatepicker is detected, then `'defaultDateFormat'` is used.
-  For flatpickr, this is used to translate date strings, not formatting.
+- **Description**: Default locale used to display values for a field of type 'date' in case no specific datepicker is used **or** to translate date strings in case of a detected datepicker (see below). Example: `'nl-BE'` or `'en-US'`.
+  Default is empty, meaning your browser locale is used if no specific datepicker is used(the same format as the input datepicker then).
+  For datepickers (fdatepicer, flatpickr, jQueryUI datepicker): this is used to translate date strings, not formatting.
 
 ---
 
@@ -447,7 +447,7 @@ Saving/restoring preferences are based on a hashed value that is generated using
 ### sortingInfoReset
 - **Type**: Boolean
 - **Default**: `True`
-- **Description**: If true, a button will be shown next to the sorting info to reset the sorting to its default next to the sorting info. Only works if sortingInfoSelector is set.
+- **Description**: If true, a button will be shown next to the sorting info to reset the sorting to its default. Only works if sortingInfoSelector is set.
 
 ---
 
@@ -462,6 +462,13 @@ Saving/restoring preferences are based on a hashed value that is generated using
 - **Type**: String
 - **Default**: None
 - **Description**: A unique identifier for the table, used for saving/restoring user preferences.
+
+---
+
+### tableReset
+- **Type**: Boolean
+- **Default**: `false`
+- **Description**: If true, a button will be shown next to the sorting info to reset the complete table to its default settings. Only works if sortingInfoSelector is set.
 
 ---
 

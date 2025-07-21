@@ -22,6 +22,7 @@
 - [recalcColumnWidthsOnce](#recalccolumnwidthsonce)
 - [reload](#reload)
 - [resetSorting](#resetsorting)
+- [resetTable](#api_methodsresettable)
 - [selectedRows](#selectedrows)
 - [selectRows](#selectrows)
 - [showCreateForm](#showcreateform)
@@ -398,6 +399,12 @@ Reloads records from the server using the last `postData`.
 ## resetSorting
 
 Resets the table sorting to its default defined settings.
+
+---
+
+## resetTable
+
+Resets the complete table to its default defined settings.
 
 ---
 

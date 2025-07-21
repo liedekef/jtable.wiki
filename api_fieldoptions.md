@@ -3,10 +3,11 @@
 - [columnResizable](#columnresizable)
 - [create](#create)
 - [edit](#edit)
+- [dateFormat](#dateformat)
+- [dateLocale](#datelocale)
 - [defaultValue](#defaultvalue)
 - [dependsOn](#dependson)
 - [display](#display)
-- [displayDateLocale](displaydatelocale)
 - [explain](#explain)
 - [input](#input)
 - [inputAttributes](#inputattributes)
@@ -24,6 +25,7 @@
 - [searchable](#searchable)
 - [sorting](#sorting)
 - [title](#title)
+- [toolbarOptions](#toolbaroptions)
 - [tooltip](#tooltip)
 - [type](#type)
 - [visibility](#visibility)
@@ -55,10 +57,20 @@ FieldName: {
 
 ---
 
-## edit
-- **Type**: Boolean
-- **Default**: `true`
-- **Description**: Indicates whether this field is shown in the "edit record" form. Default is `false` for the [`key`](#key) field and `true` for other fields.
+### dateFormat
+- **Type**: String
+- **Default**: none
+- **Also supported**: `'displayFormat'` (original field option name)
+- **Description**: per-field override of the generic option `'defaultDateFormat'`. Format of a date field if a datepicker is detected (fdatepicker, flatpickr, jQueryUI datepicker) is present. See the format of the accordingly detected datepicker. If no datepicker is detected, this value is ignored, but see `'dateLocale`'
+
+---
+
+## dateLocale
+- **Type**: String
+- **Default**: None,
+- **Description**: per-field override of the generic option `'defaultDateLocale'`. Defines the locale used to display values for a field of type 'date' in case no specific datepicker is used **or** to translate date strings in case of a detected datepicker (see below). Example: `'nl-BE'` or `'en-US'`.
+  Default is empty, meaning your browser locale is used (the same format as the input datepicker then).
+  For datepickers (fdatepicer, flatpickr, jQueryUI datepicker): this is used to translate date strings, not formatting.
 
 ---
 
@@ -72,7 +84,7 @@ FieldName: {
 ## dependsOn
 - **Type**: String or Array
 - **Default**: None
-- **Description**: Used to create **cascaded dropdowns**. If a combobox field depends on another combobox, jTable can automatically create cascaded dropdowns.
+- **Description**: Used to create **cascaded dropdowns**. If a combobox field depends on another combobox, jTable can automatically create cascaded dropdowns. The dependsOn can also be a text field (or anything that supports "val()" to get the value.
 
 Example:
 ```javascript
@@ -121,13 +133,10 @@ TestColumn: {
 
 ---
 
-## displayDateLocale
-- **Type**: String
-- **Default**: None,
-- **Description**: per-field override of the generic option `'defaultDateLocale`'. Defines the locale used to display values for a field of type 'date' in case no specific datepicker is used or to translate date strings in case of flatpickr. Example: `'nl-BE'` or `'en-US'`.
-  Default is empty, meaning your browser locale is used (the same format as the input datepicker then).
-  Ignored if jQueryUI datepicker or fdatepicker is detected, then `'defaultDateFormat'` is used.
-  For flatpickr, this is used to translate date strings, not formatting.
+## edit
+- **Type**: Boolean
+- **Default**: `true`
+- **Description**: Indicates whether this field is shown in the "edit record" form. Default is `false` for the [`key`](#key) field and `true` for other fields.
 
 ---
 
@@ -436,6 +445,13 @@ All possible options:
 - **Type**: String
 - **Default**: None
 - **Description**: The column header in the table and label in the forms for this field.
+
+---
+
+## toolbarOptions
+- **Type**: Object, Array, URL, or Function
+- **Default**: None
+- **Description**: Defines the source for an option list (e.g., combobox, radio buttons), but for the toolbar only. If not present, the value of `'options'` is taken. You can use this to create specific options for a toolbar dropdown while the regular column data is just text. In case of many data, this can be more efficient; or if you want to format the layout of the data on the server-side but still want to search specifically on options on the client-side.
 
 ---
 
