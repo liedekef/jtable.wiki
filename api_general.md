@@ -427,6 +427,7 @@ Saving/restoring preferences are based on a hashed value that is generated using
 - **Type**: Boolean
 - **Default**: `true`
 - **Description**: Indicates whether users can select a row by clicking anywhere on it.
+  If a row contains a clickable element (like a link, button, ..), clicking on that element also selects the row if this option is set. If you want to prevent the row select in this case, give the element the class "norowselectonclick".
 
 ---
 

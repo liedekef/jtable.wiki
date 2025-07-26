@@ -15,6 +15,10 @@ let jtInstance = $('#MyTable').data('jtable');
 jtInstance.editRecordByKey(42);
 ```
 
+## Prevent row select on click
+Normally, if a row contains a clickable element (like a link, button, ..), clicking on that element also selects the row if the selectOnRowClick-option is set. If you want to prevent this row select, give the element the class "norowselectonclick".
+
+
 ## CSS: force columns
 An example to use 2 columns for the create/edit dialogs:
 ```css
